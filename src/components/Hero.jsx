@@ -1,20 +1,22 @@
 
 import { hero } from '../data/content';
+import heroVideo from '../assets/Hero-bg.mp4';
 import './Hero.css';
 
 export default function Hero() {
   return (
     <section id="home" className="hero">
 
-  
       <video
         className="hero-video"
         autoPlay
         muted
         loop
         playsInline
+        preload="auto"
       >
-        <source src="/src/assets/Hero-bg.mp4" type="video/mp4" />
+        <source src={heroVideo} type="video/mp4" />
+        Your browser does not support HTML5 video.
       </video>
 
       <div className="hero-overlay"></div>
