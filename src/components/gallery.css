@@ -1,0 +1,163 @@
+
+.gallery-section {
+  padding: 90px 20px;
+  background: #ffffff;
+}
+
+.gallery-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gallery-header {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 50px;
+}
+
+.gallery-label {
+  display: inline-block;
+  color: #16a9f5;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.gallery-header h2 {
+  color: #06245c;
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.gallery-header h2 span {
+  color: #16a9f5;
+}
+
+.gallery-header p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.gallery-card {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+  border-radius: 15px;
+  background: #eaf6ff;
+  box-shadow: 0 8px 25px rgba(6, 36, 92, 0.08);
+  cursor: pointer;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.1);
+}
+
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 25px;
+  background: linear-gradient(
+    to top,
+    rgba(3, 24, 58, 0.85),
+    rgba(3, 24, 58, 0.15),
+    transparent
+  );
+  transition: background 0.3s ease;
+}
+
+.gallery-overlay span {
+  color: #65c7ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.gallery-overlay h3 {
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.gallery-card:hover .gallery-overlay {
+  background: linear-gradient(
+    to top,
+    rgba(3, 24, 58, 0.9),
+    rgba(3, 24, 58, 0.25),
+    transparent
+  );
+}
+
+
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .gallery-card {
+    height: 240px;
+  }
+
+  .gallery-header h2 {
+    font-size: 30px;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .gallery-section {
+    padding: 60px 15px;
+  }
+
+  .gallery-header {
+    margin-bottom: 30px;
+  }
+
+  .gallery-header h2 {
+    font-size: 26px;
+  }
+
+  .gallery-header p {
+    font-size: 14px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .gallery-card {
+    height: 230px;
+  }
+
+  .gallery-overlay {
+    padding: 20px;
+  }
+
+  .gallery-overlay h3 {
+    font-size: 19px;
+  }
+}

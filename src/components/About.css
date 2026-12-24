@@ -1,0 +1,556 @@
+
+.about-section {
+  padding: 90px 20px;
+  background: #f5faff;
+}
+
+.about-section .wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.about-header {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 65px;
+}
+
+.about-tag {
+  display: inline-block;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.about-header h2 {
+  color: var(--dark);
+  font-size: 37px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 15px;
+}
+
+.about-header h2 span {
+  color: var(--sky);
+}
+
+.about-header p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+
+.about-intro {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 55px;
+  align-items: center;
+  margin-bottom: 85px;
+}
+
+.intro-content h3 {
+  color: var(--dark);
+  font-size: 29px;
+  line-height: 1.4;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+.intro-content h3 span {
+  color: var(--sky);
+}
+
+.intro-content p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.highlight-card {
+  background: #ffffff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  border: 1px solid #e2eaf2;
+  transition: all 0.3s ease;
+}
+
+.highlight-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--sky);
+  box-shadow: 0 10px 25px rgba(6, 36, 92, 0.09);
+}
+
+.highlight-card span {
+  display: block;
+  color: var(--sky);
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.highlight-card h4 {
+  color: var(--dark);
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.highlight-card p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+
+.founder-section {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto 80px;
+
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 45px;
+  align-items: center;
+}
+
+
+.founder-image {
+  width: 100%;
+  height: 380px;
+  overflow: hidden;
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(6, 36, 92, 0.12);
+}
+
+.founder-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+
+.founder-content h3 {
+  color: var(--dark);
+  font-size: 31px;
+  font-weight: 800;
+  margin: 10px 0;
+}
+
+.founder-content h4 {
+  color: var(--sky);
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.founder-content p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.9;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+
+.vision-mission {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  max-width: 1050px;
+  margin: 0 auto 65px;
+}
+
+.vision-card,
+.mission-card {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 14px;
+  border: 1px solid #e2eaf2;
+  box-shadow: 0 8px 25px rgba(6, 36, 92, 0.05);
+  transition: all 0.3s ease;
+}
+
+.vision-card:hover,
+.mission-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--sky);
+  box-shadow: 0 12px 30px rgba(6, 36, 92, 0.10);
+}
+
+.vm-number {
+  display: block;
+  color: var(--sky);
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.vm-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.vm-line {
+  width: 5px;
+  height: 27px;
+  background: var(--sky);
+  border-radius: 5px;
+}
+
+.vm-heading h3 {
+  color: var(--dark);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.vision-card p,
+.mission-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+
+.cofounder-section {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 35px 20px;
+  text-align: center;
+
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e2eaf2;
+
+  box-shadow: 0 8px 25px rgba(6, 36, 92, 0.05);
+  transition: all 0.3s ease;
+}
+
+.cofounder-section:hover {
+  transform: translateY(-5px);
+  border-color: var(--sky);
+  box-shadow: 0 12px 30px rgba(6, 36, 92, 0.10);
+}
+
+.cofounder-section h3 {
+  color: var(--dark);
+  font-size: 25px;
+  font-weight: 800;
+  margin: 8px 0 12px;
+}
+
+.cofounder-section h4 {
+  color: var(--sky);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+@media (max-width: 992px) {
+
+  .about-intro {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .founder-section {
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .founder-image {
+    height: 350px;
+  }
+
+}
+
+
+@media (max-width: 768px) {
+
+  .about-section {
+    padding: 60px 18px;
+  }
+
+  .about-header {
+    margin-bottom: 40px;
+  }
+
+  .about-header h2 {
+    font-size: 29px;
+  }
+
+  .about-header p {
+    font-size: 14px;
+  }
+
+
+  .about-intro {
+    gap: 30px;
+    margin-bottom: 55px;
+  }
+
+  .intro-content h3 {
+    font-size: 25px;
+  }
+
+  .intro-content p {
+    font-size: 14px;
+  }
+
+  .about-highlights {
+    gap: 12px;
+  }
+
+  .highlight-card {
+    padding: 20px 15px;
+  }
+
+
+  .founder-section {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-bottom: 50px;
+    text-align: center;
+  }
+
+  .founder-image {
+    width: 100%;
+    max-width: 320px;
+    height: 350px;
+    margin: 0 auto;
+  }
+
+  .founder-content h3 {
+    font-size: 26px;
+  }
+
+  .founder-content h4 {
+    font-size: 15px;
+  }
+
+  .founder-content p {
+    font-size: 14px;
+  }
+
+
+  .vision-mission {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 45px;
+  }
+
+  .vision-card,
+  .mission-card {
+    padding: 28px;
+  }
+
+  .vm-heading h3 {
+    font-size: 23px;
+  }
+
+
+  .cofounder-section {
+    padding: 28px 18px;
+  }
+
+  .cofounder-section h3 {
+    font-size: 23px;
+  }
+
+  .cofounder-section h4 {
+    font-size: 18px;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .about-section {
+    padding: 50px 15px;
+  }
+
+  .about-header h2 {
+    font-size: 25px;
+  }
+
+  .about-tag {
+    font-size: 11px;
+  }
+
+  .intro-content h3 {
+    font-size: 22px;
+  }
+
+  .about-highlights {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .highlight-card h4 {
+    font-size: 15px;
+  }
+
+  .highlight-card p {
+    font-size: 12px;
+  }
+
+  .founder-image {
+    max-width: 280px;
+    height: 320px;
+  }
+
+  .founder-content h3 {
+    font-size: 23px;
+  }
+
+  .founder-content p {
+    font-size: 13px;
+  }
+
+  .vision-card,
+  .mission-card {
+    padding: 22px;
+  }
+
+  .vm-number {
+    font-size: 25px;
+  }
+
+  .vm-heading h3 {
+    font-size: 21px;
+  }
+
+  .vision-card p,
+  .mission-card p {
+    font-size: 14px;
+  }
+
+  .cofounder-section h4 {
+    font-size: 17px;
+  }
+
+}
+.founder-section {
+  background: linear-gradient(135deg, #eaf6ff, #dff2ff);
+  padding: 40px;
+  border: 1px solid #cceaff;
+  border-radius: 20px;
+  margin: 60px 0;
+  box-shadow: 0 10px 30px rgba(22, 169, 245, 0.08);
+}
+
+
+.founder-image {
+  width: 100%;
+  height: 380px;
+  overflow: hidden;
+  border-radius: 15px;
+  background: transparent;
+  box-shadow: none;
+  border: none;
+}
+
+.founder-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  background: transparent;
+}
+
+.about-collab {
+  margin: 15px 0 22px;
+  text-align: center;
+}
+
+.about-collab span {
+  display: block;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 7px;
+}
+
+.about-collab h3 {
+  display: inline-block;
+  color: #0b47a8;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.about-collab h3::after {
+  content: "";
+  display: block;
+  width: 55px;
+  height: 3px;
+  margin: 8px auto 0;
+  background: #16a9f5;
+  border-radius: 10px;
+}
+
+@media (max-width: 480px) {
+  .about-collab h3 {
+    font-size: 13px;
+    letter-spacing: 1px;
+  }
+
+  .about-collab span {
+    font-size: 10px;
+  }
+}
+
+.cofounder-section {
+  margin-bottom: 35px;
+}
+
+.vision-mission {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.about-section {
+  padding-bottom: 35px;
+}
+
+.services-section {
+  padding-top: 45px;
+}
+
+@media (max-width: 600px) {
+  .cofounder-section {
+    margin-bottom: 25px;
+  }
+
+  .vision-mission {
+    margin-bottom: 15px;
+  }
+
+  .about-section {
+    padding-bottom: 25px;
+  }
+
+  .services-section {
+    padding-top: 35px;
+  }
+}

@@ -1,0 +1,139 @@
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  position: relative;
+  z-index: 1001;
+  border-bottom: 3px solid #079fe3;
+}
+
+.navbar-container {
+  width: 100%;
+  min-height: 65px;
+  padding: 5px 25px;
+  box-sizing: border-box;
+
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+/* LOGO LEFT SIDE */
+.navbar-logo {
+  grid-column: 1;
+  justify-self: start;
+}
+
+.navbar-logo img {
+  width: 145px;
+  height: auto;
+  display: block;
+}
+
+/* MENU CENTER */
+.nav-menu {
+  grid-column: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #172b4d;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #079fe3;
+}
+
+/* HAMBURGER */
+.menu-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  font-size: 27px;
+  color: #063b80;
+  cursor: pointer;
+}
+
+/* TABLET VIEW */
+@media screen and (max-width: 1024px) {
+
+  .navbar-container {
+    grid-template-columns: 1fr auto;
+    min-height: 60px;
+    padding: 5px 15px;
+  }
+
+/* Prevent menu from staying visible after closing */
+.nav-menu {
+  transition: opacity 0.2s ease;
+}
+
+.nav-menu:not(.active) {
+  pointer-events: none;
+}
+
+  .navbar-logo {
+    grid-column: 1;
+  }
+
+  .menu-toggle {
+    display: block;
+    grid-column: 2;
+    justify-self: end;
+    z-index: 1003;
+  }
+
+  .nav-menu {
+    display: none !important;
+
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    height: calc(100dvh - 60px);
+
+    background: #ffffff;
+
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+    gap: 0;
+    padding: 15px 0;
+    box-sizing: border-box;
+
+    z-index: 1002;
+  }
+
+  .nav-menu.active {
+    display: flex !important;
+  }
+
+  .nav-menu a {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 17px;
+    border-bottom: 1px solid #eeeeee;
+  }
+}
+
+/* MOBILE VIEW */
+@media screen and (max-width: 480px) {
+
+  .navbar-logo img {
+    width: 120px;
+  }
+
+}
