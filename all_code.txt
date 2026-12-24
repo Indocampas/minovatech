@@ -1,0 +1,5084 @@
+﻿===== F:\tele\minova-website\.gitignore =====
+node_modules
+dist
+
+
+===== F:\tele\minova-website\index.html =====
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Minova Technologies</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+
+
+===== F:\tele\minova-website\package-lock.json =====
+{
+  "name": "minova-website",
+  "version": "1.0.0",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "": {
+      "name": "minova-website",
+      "version": "1.0.0",
+      "dependencies": {
+        "lucide-react": "^1.92.0",
+        "react": "18.3.1",
+        "react-dom": "18.3.1",
+        "react-router-dom": "^7.18.7"
+      },
+      "devDependencies": {
+        "@vitejs/plugin-react": "4.3.4",
+        "vite": "5.4.11"
+      }
+    },
+    "node_modules/@babel/code-frame": {
+      "version": "7.29.17",
+      "resolved": "https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.29.17.tgz",
+      "integrity": "sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/helper-validator-identifier": "^7.29.17",
+        "js-tokens": "^4.0.0",
+        "picocolors": "^1.1.1"
+      },
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@babel/compat-data": {
+      "version": "7.29.17",
+      "resolved": "https://registry.npmjs.org/@babel/compat-data/-/compat-data-7.29.17.tgz",
+      "integrity": "sha512-pC/HCNB1loXYCLB9S7FDieWKJiXH8LJTUGFvVAm+7hWUKBjL07EcvVITNH9KlXdS/TTSbChZHZCYx/yag6LbRw==",
+      "dev": true,
+      "license": "MIT",
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@babel/core": {
+      "version": "7.29.19",
+      "resolved": "https://registry.npmjs.org/@babel/core/-/core-7.29.19.tgz",
+      "integrity": "sha512-NX8UhmsppfWGTOgqJBs5XF4NopcF8/7kKvFm+1DieVDt+58Jg/rzHkERYvnipkQ/CaYuDlMOY0XpHLQuiAIRPw==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/code-frame": "^7.29.17",
+        "@babel/generator": "^7.29.19",
+        "@babel/helper-compilation-targets": "^7.29.17",
+        "@babel/helper-module-transforms": "^7.29.17",
+        "@babel/helpers": "^7.29.19",
+        "@babel/parser": "^7.29.19",
+        "@babel/template": "^7.29.17",
+        "@babel/traverse": "^7.29.18",
+        "@babel/types": "^7.29.18",
+        "@jridgewell/remapping": "^2.3.5",
+        "convert-source-map": "^2.0.0",
+        "debug": "^4.1.0",
+        "gensync": "^1.0.0-beta.2",
+        "json5": "^2.2.3",
+        "semver": "^6.3.1"
+      },
+      "engines": {
+        "node": ">=6.9.0"
+      },
+      "funding": {
+        "type": "opencollective",
+        "url": "https://opencollective.com/babel"
+      }
+    },
+    "node_modules/@babel/generator": {
+      "version": "7.29.19",
+      "resolved": "https://registry.npmjs.org/@babel/generator/-/generator-7.29.19.tgz",
+      "integrity": "sha512-P2hbWVD3zUH/mqEj1AfNmyVcyWsSlTP1UyEIY9rd1fGjtapJR07DHIOvAGvDsgownmx/TUGK47MB1hbl3hIf7g==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/parser": "^7.29.19",
+        "@babel/types": "^7.29.18",
+        "@jridgewell/gen-mapping": "^0.3.12",
+        "@jridgewell/trace-mapping": "^0.3.28",
+        "jsesc": "^3.0.2"
+      },
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@babel/helper-compilation-targets": {
+      "version": "7.29.17",
+      "resolved": "https://registry.npmjs.org/@babel/helper-compilation-targets/-/helper-compilation-targets-7.29.17.tgz",
+      "integrity": "sha512-6uFqkZstBw0lSRaEr/7HNuqURHubX4BvnN0FbbIBNFa5/nUcKLp5AFubCcUlbik9mI/Ztsz3mdjjpqoF3dVqrA==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/compat-data": "^7.29.17",
+        "@babel/helper-validator-option": "^7.29.17",
+        "browserslist": "^4.24.0",
+        "lru-cache": "^5.1.1",
+        "semver": "^6.3.1"
+      },
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@babel/helper-globals": {
+      "version": "7.29.17",
+      "resolved": "https://registry.npmjs.org/@babel/helper-globals/-/helper-globals-7.29.17.tgz",
+      "integrity": "sha512-SeQUwFlH8hH1vjUmBFeqwxt6Nsjp01MKEZOtZPJ86lpA4GBdb/o0dShjC+Awf7v74/+84KIL1RiJ4TOJj6gU+A==",
+      "dev": true,
+      "license": "MIT",
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@babel/helper-module-imports": {
+      "version": "7.29.17",
+      "resolved": "https://registry.npmjs.org/@babel/helper-module-imports/-/helper-module-imports-7.29.17.tgz",
+      "integrity": "sha512-bLxkfvUEHeWShbadKTm7EfDCkosXZh6PjWEa9bYiCuob24c0nm388ara2Hz6KisGaXe+XCsi6VyfJNSJjeUUwg==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/traverse": "^7.29.17",
+        "@babel/types": "^7.29.17"
+      },
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@babel/helper-module-transforms": {
+      "version": "7.29.17",
+      "resolved": "https://registry.npmjs.org/@babel/helper-module-transforms/-/helper-module-transforms-7.29.17.tgz",
+      "integrity": "sha512-eY/pAYlV7pC5biPmW0M7fDqv1D+opqI0Ioa6OQeg0AV3465b8K8g9I9fvZIV11u35f7jU6q5RXYlUD6k4QLC3w==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/helper-module-imports": "^7.29.17",
+        "@babel/helper-validator-identifier": "^7.29.17",
+        "@babel/traverse": "^7.29.17"
+      },
+      "engines": {
+        "node": ">=6.9.0"
+      },
+      "peerDependencies": {
+        "@babel/core": "^7.0.0"
+      }
+    },
+    "node_modules/@babel/helper-plugin-utils": {
+      "version": "7.29.17",
+      "resolved": "https://registry.npmjs.org/@babel/helper-plugin-utils/-/helper-plugin-utils-7.29.17.tgz",
+      "integrity": "sha512-pdztM6tDPJu52CYy07frAD1XpDAvndtxPhPyehcarNv5Pyq5hutWmTVXd0XIPaI749vUIJ+vxG6KYWoVExn+lg==",
+      "dev": true,
+      "license": "MIT",
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@babel/helper-string-parser": {
+      "version": "7.29.17",
+      "resolved": "https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.17.tgz",
+      "integrity": "sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==",
+      "dev": true,
+      "license": "MIT",
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@babel/helper-validator-identifier": {
+      "version": "7.29.17",
+      "resolved": "https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.17.tgz",
+      "integrity": "sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==",
+      "dev": true,
+      "license": "MIT",
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@babel/helper-validator-option": {
+      "version": "7.29.17",
+      "resolved": "https://registry.npmjs.org/@babel/helper-validator-option/-/helper-validator-option-7.29.17.tgz",
+      "integrity": "sha512-Pr+bjfbd4TYVax16KyHVyElTnid5nbWQWQvA/dPlESoKVZ8B4eTAUhoqug/mtD9hWAEgIQIOyvjUBMI9HjdrGw==",
+      "dev": true,
+      "license": "MIT",
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@babel/helpers": {
+      "version": "7.29.19",
+      "resolved": "https://registry.npmjs.org/@babel/helpers/-/helpers-7.29.19.tgz",
+      "integrity": "sha512-osRuTm8SyA/jYg/+FlamAvYnCxFI89Br9nFOzDCCQrhS7pa/Z017V4E539cQux5AWtbFm4Od2SAqBAbbX2dA4w==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/template": "^7.29.17",
+        "@babel/types": "^7.29.18"
+      },
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@babel/parser": {
+      "version": "7.29.19",
+      "resolved": "https://registry.npmjs.org/@babel/parser/-/parser-7.29.19.tgz",
+      "integrity": "sha512-zLFoY8ICIT25yZLAN+y6TwE6B2tCqS0N68EKlsIIaF+7l2uYt10aytozcrz8rd3NIyYSJmDPw1cGmsHj0ePprg==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/types": "^7.29.18"
+      },
+      "bin": {
+        "parser": "bin/babel-parser.js"
+      },
+      "engines": {
+        "node": ">=6.0.0"
+      }
+    },
+    "node_modules/@babel/plugin-transform-react-jsx-self": {
+      "version": "7.29.7",
+      "resolved": "https://registry.npmjs.org/@babel/plugin-transform-react-jsx-self/-/plugin-transform-react-jsx-self-7.29.7.tgz",
+      "integrity": "sha512-TL0hMc9xzy86VD31nUiwzd5otRAcyEPcsegCxolO0PvcXuH1v0kECe/UIznYFihpkvU5wg/jk4v0TTEFfm53fw==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/helper-plugin-utils": "^7.29.7"
+      },
+      "engines": {
+        "node": ">=6.9.0"
+      },
+      "peerDependencies": {
+        "@babel/core": "^7.0.0-0"
+      }
+    },
+    "node_modules/@babel/plugin-transform-react-jsx-source": {
+      "version": "7.29.7",
+      "resolved": "https://registry.npmjs.org/@babel/plugin-transform-react-jsx-source/-/plugin-transform-react-jsx-source-7.29.7.tgz",
+      "integrity": "sha512-06IyK09H3wi4cGbhDBwp5gUGo0IKtnYa8tyTiephirPCK6fbobVGiXMMI5zLQ4aKEYP3wZ3ArU44o+8KMrSG/Q==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/helper-plugin-utils": "^7.29.7"
+      },
+      "engines": {
+        "node": ">=6.9.0"
+      },
+      "peerDependencies": {
+        "@babel/core": "^7.0.0-0"
+      }
+    },
+    "node_modules/@babel/template": {
+      "version": "7.29.17",
+      "resolved": "https://registry.npmjs.org/@babel/template/-/template-7.29.17.tgz",
+      "integrity": "sha512-D4nOLKOzIBwn7/Z78h3UPEwzFObmPVTukBJ9+63BijgMVeLj6mQ77FJb6YCZ4QBo6VjAk/yj4QnpKusTcBy6vA==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/code-frame": "^7.29.17",
+        "@babel/parser": "^7.29.17",
+        "@babel/types": "^7.29.17"
+      },
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@babel/traverse": {
+      "version": "7.29.18",
+      "resolved": "https://registry.npmjs.org/@babel/traverse/-/traverse-7.29.18.tgz",
+      "integrity": "sha512-4d9bEGBJqWmJAih7+fkSQQIzcnmzhXhk4Y7s3iBNj+EMBN/IkmX//3wa0HG0hH4vzf0oJfbqg0FWCmVn7rTFAQ==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/code-frame": "^7.29.17",
+        "@babel/generator": "^7.29.17",
+        "@babel/helper-globals": "^7.29.17",
+        "@babel/parser": "^7.29.18",
+        "@babel/template": "^7.29.17",
+        "@babel/types": "^7.29.18",
+        "debug": "^4.3.1"
+      },
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@babel/types": {
+      "version": "7.29.18",
+      "resolved": "https://registry.npmjs.org/@babel/types/-/types-7.29.18.tgz",
+      "integrity": "sha512-mE7CnaDw8d6YZeACu9N6OVAI/XJ0G4QmWGBfQ0jC+1UOvZheAwPeygLhDZ1sCce9lR4q/NuCfa4r6Jqs86Mgcg==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/helper-string-parser": "^7.29.17",
+        "@babel/helper-validator-identifier": "^7.29.17"
+      },
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/@esbuild/aix-ppc64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/aix-ppc64/-/aix-ppc64-0.21.5.tgz",
+      "integrity": "sha512-1SDgH6ZSPTlggy1yI6+Dbkiz8xzpHJEVAlF/AM1tHPLsf5STom9rwtjE4hKAF20FfXXNTFqEYXyJNWh1GiZedQ==",
+      "cpu": [
+        "ppc64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "aix"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/android-arm": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/android-arm/-/android-arm-0.21.5.tgz",
+      "integrity": "sha512-vCPvzSjpPHEi1siZdlvAlsPxXl7WbOVUBBAowWug4rJHb68Ox8KualB+1ocNvT5fjv6wpkX6o/iEpbDrf68zcg==",
+      "cpu": [
+        "arm"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "android"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/android-arm64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/android-arm64/-/android-arm64-0.21.5.tgz",
+      "integrity": "sha512-c0uX9VAUBQ7dTDCjq+wdyGLowMdtR/GoC2U5IYk/7D1H1JYC0qseD7+11iMP2mRLN9RcCMRcjC4YMclCzGwS/A==",
+      "cpu": [
+        "arm64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "android"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/android-x64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/android-x64/-/android-x64-0.21.5.tgz",
+      "integrity": "sha512-D7aPRUUNHRBwHxzxRvp856rjUHRFW1SdQATKXH2hqA0kAZb1hKmi02OpYRacl0TxIGz/ZmXWlbZgjwWYaCakTA==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "android"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/darwin-arm64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.21.5.tgz",
+      "integrity": "sha512-DwqXqZyuk5AiWWf3UfLiRDJ5EDd49zg6O9wclZ7kUMv2WRFr4HKjXp/5t8JZ11QbQfUS6/cRCKGwYhtNAY88kQ==",
+      "cpu": [
+        "arm64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "darwin"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/darwin-x64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/darwin-x64/-/darwin-x64-0.21.5.tgz",
+      "integrity": "sha512-se/JjF8NlmKVG4kNIuyWMV/22ZaerB+qaSi5MdrXtd6R08kvs2qCN4C09miupktDitvh8jRFflwGFBQcxZRjbw==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "darwin"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/freebsd-arm64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/freebsd-arm64/-/freebsd-arm64-0.21.5.tgz",
+      "integrity": "sha512-5JcRxxRDUJLX8JXp/wcBCy3pENnCgBR9bN6JsY4OmhfUtIHe3ZW0mawA7+RDAcMLrMIZaf03NlQiX9DGyB8h4g==",
+      "cpu": [
+        "arm64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "freebsd"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/freebsd-x64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/freebsd-x64/-/freebsd-x64-0.21.5.tgz",
+      "integrity": "sha512-J95kNBj1zkbMXtHVH29bBriQygMXqoVQOQYA+ISs0/2l3T9/kj42ow2mpqerRBxDJnmkUDCaQT/dfNXWX/ZZCQ==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "freebsd"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/linux-arm": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-arm/-/linux-arm-0.21.5.tgz",
+      "integrity": "sha512-bPb5AHZtbeNGjCKVZ9UGqGwo8EUu4cLq68E95A53KlxAPRmUyYv2D6F0uUI65XisGOL1hBP5mTronbgo+0bFcA==",
+      "cpu": [
+        "arm"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/linux-arm64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-arm64/-/linux-arm64-0.21.5.tgz",
+      "integrity": "sha512-ibKvmyYzKsBeX8d8I7MH/TMfWDXBF3db4qM6sy+7re0YXya+K1cem3on9XgdT2EQGMu4hQyZhan7TeQ8XkGp4Q==",
+      "cpu": [
+        "arm64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/linux-ia32": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-ia32/-/linux-ia32-0.21.5.tgz",
+      "integrity": "sha512-YvjXDqLRqPDl2dvRODYmmhz4rPeVKYvppfGYKSNGdyZkA01046pLWyRKKI3ax8fbJoK5QbxblURkwK/MWY18Tg==",
+      "cpu": [
+        "ia32"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/linux-loong64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-loong64/-/linux-loong64-0.21.5.tgz",
+      "integrity": "sha512-uHf1BmMG8qEvzdrzAqg2SIG/02+4/DHB6a9Kbya0XDvwDEKCoC8ZRWI5JJvNdUjtciBGFQ5PuBlpEOXQj+JQSg==",
+      "cpu": [
+        "loong64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/linux-mips64el": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-mips64el/-/linux-mips64el-0.21.5.tgz",
+      "integrity": "sha512-IajOmO+KJK23bj52dFSNCMsz1QP1DqM6cwLUv3W1QwyxkyIWecfafnI555fvSGqEKwjMXVLokcV5ygHW5b3Jbg==",
+      "cpu": [
+        "mips64el"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/linux-ppc64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-ppc64/-/linux-ppc64-0.21.5.tgz",
+      "integrity": "sha512-1hHV/Z4OEfMwpLO8rp7CvlhBDnjsC3CttJXIhBi+5Aj5r+MBvy4egg7wCbe//hSsT+RvDAG7s81tAvpL2XAE4w==",
+      "cpu": [
+        "ppc64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/linux-riscv64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-riscv64/-/linux-riscv64-0.21.5.tgz",
+      "integrity": "sha512-2HdXDMd9GMgTGrPWnJzP2ALSokE/0O5HhTUvWIbD3YdjME8JwvSCnNGBnTThKGEB91OZhzrJ4qIIxk/SBmyDDA==",
+      "cpu": [
+        "riscv64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/linux-s390x": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-s390x/-/linux-s390x-0.21.5.tgz",
+      "integrity": "sha512-zus5sxzqBJD3eXxwvjN1yQkRepANgxE9lgOW2qLnmr8ikMTphkjgXu1HR01K4FJg8h1kEEDAqDcZQtbrRnB41A==",
+      "cpu": [
+        "s390x"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/linux-x64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/linux-x64/-/linux-x64-0.21.5.tgz",
+      "integrity": "sha512-1rYdTpyv03iycF1+BhzrzQJCdOuAOtaqHTWJZCWvijKD2N5Xu0TtVC8/+1faWqcP9iBCWOmjmhoH94dH82BxPQ==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/netbsd-x64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/netbsd-x64/-/netbsd-x64-0.21.5.tgz",
+      "integrity": "sha512-Woi2MXzXjMULccIwMnLciyZH4nCIMpWQAs049KEeMvOcNADVxo0UBIQPfSmxB3CWKedngg7sWZdLvLczpe0tLg==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "netbsd"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/openbsd-x64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/openbsd-x64/-/openbsd-x64-0.21.5.tgz",
+      "integrity": "sha512-HLNNw99xsvx12lFBUwoT8EVCsSvRNDVxNpjZ7bPn947b8gJPzeHWyNVhFsaerc0n3TsbOINvRP2byTZ5LKezow==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "openbsd"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/sunos-x64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/sunos-x64/-/sunos-x64-0.21.5.tgz",
+      "integrity": "sha512-6+gjmFpfy0BHU5Tpptkuh8+uw3mnrvgs+dSPQXQOv3ekbordwnzTVEb4qnIvQcYXq6gzkyTnoZ9dZG+D4garKg==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "sunos"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/win32-arm64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/win32-arm64/-/win32-arm64-0.21.5.tgz",
+      "integrity": "sha512-Z0gOTd75VvXqyq7nsl93zwahcTROgqvuAcYDUr+vOv8uHhNSKROyU961kgtCD1e95IqPKSQKH7tBTslnS3tA8A==",
+      "cpu": [
+        "arm64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "win32"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/win32-ia32": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/win32-ia32/-/win32-ia32-0.21.5.tgz",
+      "integrity": "sha512-SWXFF1CL2RVNMaVs+BBClwtfZSvDgtL//G/smwAc5oVK/UPu2Gu9tIaRgFmYFFKrmg3SyAjSrElf0TiJ1v8fYA==",
+      "cpu": [
+        "ia32"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "win32"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@esbuild/win32-x64": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.21.5.tgz",
+      "integrity": "sha512-tQd/1efJuzPC6rCFwEvLtci/xNFcTZknmXs98FYDfGE4wP9ClFV98nyKrzJKVPMhdDnjzLhdUyMX4PsQAPjwIw==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "win32"
+      ],
+      "engines": {
+        "node": ">=12"
+      }
+    },
+    "node_modules/@jridgewell/gen-mapping": {
+      "version": "0.3.13",
+      "resolved": "https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz",
+      "integrity": "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@jridgewell/sourcemap-codec": "^1.5.0",
+        "@jridgewell/trace-mapping": "^0.3.24"
+      }
+    },
+    "node_modules/@jridgewell/remapping": {
+      "version": "2.3.5",
+      "resolved": "https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz",
+      "integrity": "sha512-LI9u/+laYG4Ds1TDKSJW2YPrIlcVYOwi2fUC6xB43lueCjgxV4lffOCZCtYFiH6TNOX+tQKXx97T4IKHbhyHEQ==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@jridgewell/gen-mapping": "^0.3.5",
+        "@jridgewell/trace-mapping": "^0.3.24"
+      }
+    },
+    "node_modules/@jridgewell/resolve-uri": {
+      "version": "3.1.3",
+      "resolved": "https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.3.tgz",
+      "integrity": "sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g==",
+      "dev": true,
+      "license": "MIT",
+      "engines": {
+        "node": ">=6.0.0"
+      }
+    },
+    "node_modules/@jridgewell/sourcemap-codec": {
+      "version": "1.6.0",
+      "resolved": "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz",
+      "integrity": "sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==",
+      "dev": true,
+      "license": "MIT"
+    },
+    "node_modules/@jridgewell/trace-mapping": {
+      "version": "0.3.31",
+      "resolved": "https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz",
+      "integrity": "sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@jridgewell/resolve-uri": "^3.1.0",
+        "@jridgewell/sourcemap-codec": "^1.4.14"
+      }
+    },
+    "node_modules/@rollup/rollup-android-arm-eabi": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-android-arm-eabi/-/rollup-android-arm-eabi-4.71.0.tgz",
+      "integrity": "sha512-/o11tu1olB3S19Qa7gB3lBCxBDgIAftYh1B1xenF0U9yyOKPxnyDhKLnIFFfukovL4v+mgeERFgXngDwfJBrUw==",
+      "cpu": [
+        "arm"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "android"
+      ]
+    },
+    "node_modules/@rollup/rollup-android-arm64": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-android-arm64/-/rollup-android-arm64-4.71.0.tgz",
+      "integrity": "sha512-z0FBLOpHvKvjGbEBo6L2Z2/muLUxzCdthJe0L8Gzy8U9Fj7Epifal5w7aKkQ4VaWFm1MDWvD+D17vd0kTAMqEQ==",
+      "cpu": [
+        "arm64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "android"
+      ]
+    },
+    "node_modules/@rollup/rollup-android-x64": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-android-x64/-/rollup-android-x64-4.71.0.tgz",
+      "integrity": "sha512-O6CMrN6SWCC1SgdfEMaBWLH/7o0B9Q9qfkqULvm9eiRFJcV8mv0+MXh6o6yWAKFxHXOtwTc7X9yn3m/Z/7PmCA==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "android"
+      ]
+    },
+    "node_modules/@rollup/rollup-darwin-arm64": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.71.0.tgz",
+      "integrity": "sha512-t9FgScqkvztmhSR/Xh7VJt7NNBYNUa/WsrTbUtleUtic+3HDDE3Wphhb3ITEDjZoCMdPS9WW79HZlyyeGmSUsQ==",
+      "cpu": [
+        "arm64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "darwin"
+      ]
+    },
+    "node_modules/@rollup/rollup-darwin-x64": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-darwin-x64/-/rollup-darwin-x64-4.71.0.tgz",
+      "integrity": "sha512-ZbgLtkqI953xkDoIUxsPCADcI6DU7uC/zULd6YW2zokpv1TN63wYOxfDu8ewSGhi5P25GzbnVHEES/YK04nQ9Q==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "darwin"
+      ]
+    },
+    "node_modules/@rollup/rollup-freebsd-arm64": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-freebsd-arm64/-/rollup-freebsd-arm64-4.71.0.tgz",
+      "integrity": "sha512-gEaei1SIGmurUoKhS7jSdWVJ5WW2nIVrxT7M1B/2ud7+bDvhdFIV6KyTlGDHfOlFjiD/KzcGkR1fD9EdM6XcLQ==",
+      "cpu": [
+        "arm64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "freebsd"
+      ]
+    },
+    "node_modules/@rollup/rollup-freebsd-x64": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-freebsd-x64/-/rollup-freebsd-x64-4.71.0.tgz",
+      "integrity": "sha512-fcciCrMyU3jAJTe5Pl57LP9F42d/e9CKVwgTa9GSJetGtC90q9g9rxYH32Mz72kQh40WgnuuQW+uqCOxERPJ6Q==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "freebsd"
+      ]
+    },
+    "node_modules/@rollup/rollup-linux-arm-gnueabihf": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-arm-gnueabihf/-/rollup-linux-arm-gnueabihf-4.71.0.tgz",
+      "integrity": "sha512-lxaWiLKXNj/p8VGJ9eCG4LIpJ173q/VwFeRSCs5PzdoXhvmZnwChsNW42Kg+iRQBhlM1+IpnHU/X+w5i6mnsfQ==",
+      "cpu": [
+        "arm"
+      ],
+      "dev": true,
+      "libc": [
+        "glibc"
+      ],
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ]
+    },
+    "node_modules/@rollup/rollup-linux-arm-musleabihf": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-arm-musleabihf/-/rollup-linux-arm-musleabihf-4.71.0.tgz",
+      "integrity": "sha512-8V3OzQ3kacAp7XF2bXx+y2x+iOtLsHFWBsnVtrZSs7V90j7cZIzuc/ylkqog0QD4OOAWwHbUpwKjYx4SGlYflw==",
+      "cpu": [
+        "arm"
+      ],
+      "dev": true,
+      "libc": [
+        "musl"
+      ],
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ]
+    },
+    "node_modules/@rollup/rollup-linux-arm64-gnu": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-arm64-gnu/-/rollup-linux-arm64-gnu-4.71.0.tgz",
+      "integrity": "sha512-VnrO2laSx0pT2nuE9dJgjF5e5cKIIIDC3dcCyLJaxI066On99l3YxW40qY7t7w/QgHRKjdCNMig6010TKSMP0A==",
+      "cpu": [
+        "arm64"
+      ],
+      "dev": true,
+      "libc": [
+        "glibc"
+      ],
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ]
+    },
+    "node_modules/@rollup/rollup-linux-arm64-musl": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-arm64-musl/-/rollup-linux-arm64-musl-4.71.0.tgz",
+      "integrity": "sha512-hku/BFEPlW/hjUA3jtmamDiwOU6eBtHnSMFyv8cNIod/bdB57wNa9Eth9peAVwGoSpcHttGudC41usEhDw8HPA==",
+      "cpu": [
+        "arm64"
+      ],
+      "dev": true,
+      "libc": [
+        "musl"
+      ],
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ]
+    },
+    "node_modules/@rollup/rollup-linux-loong64-gnu": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-loong64-gnu/-/rollup-linux-loong64-gnu-4.71.0.tgz",
+      "integrity": "sha512-377T6bl43FmAd8hO6p5Ed/0HcMcBR6AKA13zV/r3cq/Kt16m4gYCpKXlv8NeoE6X0XjAObO846IjEUENMbNKuA==",
+      "cpu": [
+        "loong64"
+      ],
+      "dev": true,
+      "libc": [
+        "glibc"
+      ],
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ]
+    },
+    "node_modules/@rollup/rollup-linux-loong64-musl": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-loong64-musl/-/rollup-linux-loong64-musl-4.71.0.tgz",
+      "integrity": "sha512-FD/TT6OJyZ+cl/sZjCi5s0tF7dlyfWc/Swl19L1zB6e8DL2d9CzOXrl4IcFB2uaobzRQNZVbGD5nwGig9fu/UA==",
+      "cpu": [
+        "loong64"
+      ],
+      "dev": true,
+      "libc": [
+        "musl"
+      ],
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ]
+    },
+    "node_modules/@rollup/rollup-linux-ppc64-gnu": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-ppc64-gnu/-/rollup-linux-ppc64-gnu-4.71.0.tgz",
+      "integrity": "sha512-mg0x9GiB9SohpRf58zBIFD6aSUiIn7XINKOQ5Odb2wgDUPy0Fgn77f8IXn0oJuqQ7u2adr2pgWKUqKA/2rvWWA==",
+      "cpu": [
+        "ppc64"
+      ],
+      "dev": true,
+      "libc": [
+        "glibc"
+      ],
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ]
+    },
+    "node_modules/@rollup/rollup-linux-ppc64-musl": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-ppc64-musl/-/rollup-linux-ppc64-musl-4.71.0.tgz",
+      "integrity": "sha512-SreaZc/GiQCuEeOBY8bS8JYa/v0FRinuapFcI/7fochQecL/zF1Obw3JJerlDHSDSUA0xodbNi5oUC167ncxZw==",
+      "cpu": [
+        "ppc64"
+      ],
+      "dev": true,
+      "libc": [
+        "musl"
+      ],
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ]
+    },
+    "node_modules/@rollup/rollup-linux-riscv64-gnu": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-riscv64-gnu/-/rollup-linux-riscv64-gnu-4.71.0.tgz",
+      "integrity": "sha512-/VBptN6fq3JhHZN8kN2AQkGQqBxlpSYPPAqcifhfJwhaukUm/r3ZfJmXuj1SORjB/URX0j8LROlsFtVjZcXFzA==",
+      "cpu": [
+        "riscv64"
+      ],
+      "dev": true,
+      "libc": [
+        "glibc"
+      ],
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ]
+    },
+    "node_modules/@rollup/rollup-linux-riscv64-musl": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-riscv64-musl/-/rollup-linux-riscv64-musl-4.71.0.tgz",
+      "integrity": "sha512-f3vBodq7dSFApS00e26SXFaUnguT0VY10A1Fj70kUddXCH68TdQJ0xQVu15qkxt5/9aI/jNiNHBwW/lWlfCvuA==",
+      "cpu": [
+        "riscv64"
+      ],
+      "dev": true,
+      "libc": [
+        "musl"
+      ],
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ]
+    },
+    "node_modules/@rollup/rollup-linux-s390x-gnu": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-s390x-gnu/-/rollup-linux-s390x-gnu-4.71.0.tgz",
+      "integrity": "sha512-P2bfkI3XYtKgy6eGuOYO752lCQegf4Q7XB4aQ9xeanm2loq/zkqX4mv9DBRSWxsTN9+AaNZMh5f86ST8uiWysA==",
+      "cpu": [
+        "s390x"
+      ],
+      "dev": true,
+      "libc": [
+        "glibc"
+      ],
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ]
+    },
+    "node_modules/@rollup/rollup-linux-x64-gnu": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.71.0.tgz",
+      "integrity": "sha512-Y3yEqIAo53y1Qgg/r94kBSVxIfbBwS/sGbnJ+sOS0yk75td9nLxASu0b78zUnhCrB3QlnjWOci+DqtMj/MbGYQ==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "libc": [
+        "glibc"
+      ],
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ]
+    },
+    "node_modules/@rollup/rollup-linux-x64-musl": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-linux-x64-musl/-/rollup-linux-x64-musl-4.71.0.tgz",
+      "integrity": "sha512-nTkdV047MBqdEBdAVo/ettrNvhNMNf9IZnYOtuVTENKkgCwmLlWa9ZK4uo3gO90ge0IEksqUQ4JduL/QngV49Q==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "libc": [
+        "musl"
+      ],
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "linux"
+      ]
+    },
+    "node_modules/@rollup/rollup-openbsd-x64": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-openbsd-x64/-/rollup-openbsd-x64-4.71.0.tgz",
+      "integrity": "sha512-hslmeUczSzN+3C6yVb9rq963aKcfx2sVF6x1bkBl9nsNye8sNJ8gcC5jGq/L7YwSS7YODx6V7qNEyH87/5hO0Q==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "openbsd"
+      ]
+    },
+    "node_modules/@rollup/rollup-openharmony-arm64": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-openharmony-arm64/-/rollup-openharmony-arm64-4.71.0.tgz",
+      "integrity": "sha512-jfIX1Ihs0Q/uWdjYMQ7G4aDs2cSOZOBrIxmBBJaD9deOjYEooh8+hu+lvQcKaO161J1N9666xHldhvx0gaVkXQ==",
+      "cpu": [
+        "arm64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "openharmony"
+      ]
+    },
+    "node_modules/@rollup/rollup-win32-arm64-msvc": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-win32-arm64-msvc/-/rollup-win32-arm64-msvc-4.71.0.tgz",
+      "integrity": "sha512-zbiqbsQeyx2/rQyAlDuUHhufgsKLqpVm5BX3TbeJtpJ2VXTh43QknPlkuS0Id4zg11CeIar5zKmdAoOlSxVRHA==",
+      "cpu": [
+        "arm64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "win32"
+      ]
+    },
+    "node_modules/@rollup/rollup-win32-ia32-msvc": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-win32-ia32-msvc/-/rollup-win32-ia32-msvc-4.71.0.tgz",
+      "integrity": "sha512-knjqNuUZOJ/RjX4raUTAOr2Df04a+uxYpHLu4npqR/C1MDN4/04Wwj9OXwKFkR3nmseSmUMXzgDr+KQe34szig==",
+      "cpu": [
+        "ia32"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "win32"
+      ]
+    },
+    "node_modules/@rollup/rollup-win32-x64-gnu": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.71.0.tgz",
+      "integrity": "sha512-cY7TocVG/oV/IyYk2uq/UPbnpXgxDH5D8PaEI5K2IMi1JBoh6di+MrC1jofh8ysUKU/1cAWXbpeSaUq4z/AGyQ==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "win32"
+      ]
+    },
+    "node_modules/@rollup/rollup-win32-x64-msvc": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.71.0.tgz",
+      "integrity": "sha512-iJMO9SnbBXsasVVjZtHBAF6w+zEVKgJCUXqygaJrhrxzCDhQ1fqFXfhMFxOF9lep3x/OOWYFqZ2GcmsM920pUQ==",
+      "cpu": [
+        "x64"
+      ],
+      "dev": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "win32"
+      ]
+    },
+    "node_modules/@types/babel__core": {
+      "version": "7.20.5",
+      "resolved": "https://registry.npmjs.org/@types/babel__core/-/babel__core-7.20.5.tgz",
+      "integrity": "sha512-qoQprZvz5wQFJwMDqeseRXWv3rqMvhgpbXFfVyWhbx9X47POIA6i/+dXefEmZKoAgOaTdaIgNSMqMIU61yRyzA==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/parser": "^7.20.7",
+        "@babel/types": "^7.20.7",
+        "@types/babel__generator": "*",
+        "@types/babel__template": "*",
+        "@types/babel__traverse": "*"
+      }
+    },
+    "node_modules/@types/babel__generator": {
+      "version": "7.27.1",
+      "resolved": "https://registry.npmjs.org/@types/babel__generator/-/babel__generator-7.27.1.tgz",
+      "integrity": "sha512-KQmpJ5FrfariHVkTg8oN3AGmEaJLXXLLHain6TMy2Y6P+Lak/Kjro0TZUsclHnNYxZVr9d96aPVJ4dj6nTQh2g==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/types": "^7.0.0"
+      }
+    },
+    "node_modules/@types/babel__template": {
+      "version": "7.4.4",
+      "resolved": "https://registry.npmjs.org/@types/babel__template/-/babel__template-7.4.4.tgz",
+      "integrity": "sha512-h/NUaSyG5EyxBIp8YRxo4RMe2/qQgvyowRwVMzhYhBCONbW8PUsg4lkFMrhgZhUe5z3L3MiLDuvyJ/CaPa2A8A==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/parser": "^7.1.0",
+        "@babel/types": "^7.0.0"
+      }
+    },
+    "node_modules/@types/babel__traverse": {
+      "version": "7.28.0",
+      "resolved": "https://registry.npmjs.org/@types/babel__traverse/-/babel__traverse-7.28.0.tgz",
+      "integrity": "sha512-8PvcXf70gTDZBgt9ptxJ8elBeBjcLOAcOtoO/mPJjtji1+CdGbHgm77om1GrsPxsiE+uXIpNSK64UYaIwQXd4Q==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/types": "^7.28.2"
+      }
+    },
+    "node_modules/@types/estree": {
+      "version": "1.0.11",
+      "resolved": "https://registry.npmjs.org/@types/estree/-/estree-1.0.11.tgz",
+      "integrity": "sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==",
+      "dev": true,
+      "license": "MIT"
+    },
+    "node_modules/@vitejs/plugin-react": {
+      "version": "4.3.4",
+      "resolved": "https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-4.3.4.tgz",
+      "integrity": "sha512-SCCPBJtYLdE8PX/7ZQAs1QAZ8Jqwih+0VBLum1EGqmCCQal+MIUqLCzj3ZUy8ufbC0cAM4LRlSTm7IQJwWT4ug==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@babel/core": "^7.26.0",
+        "@babel/plugin-transform-react-jsx-self": "^7.25.9",
+        "@babel/plugin-transform-react-jsx-source": "^7.25.9",
+        "@types/babel__core": "^7.20.5",
+        "react-refresh": "^0.14.2"
+      },
+      "engines": {
+        "node": "^14.18.0 || >=16.0.0"
+      },
+      "peerDependencies": {
+        "vite": "^4.2.0 || ^5.0.0 || ^6.0.0"
+      }
+    },
+    "node_modules/baseline-browser-mapping": {
+      "version": "2.11.44",
+      "resolved": "https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.11.44.tgz",
+      "integrity": "sha512-PLpJYAY52EQ4M5wQLvf3P4xUN5YkMKgvSj4blxNwUphH7AqgHzXSscLg1xGVHJp0Q7bWAONvTQ8NjUo3R5ERIw==",
+      "dev": true,
+      "license": "Apache-2.0",
+      "bin": {
+        "baseline-browser-mapping": "dist/cli.cjs"
+      },
+      "engines": {
+        "node": ">=6.0.0"
+      }
+    },
+    "node_modules/browserslist": {
+      "version": "4.29.6",
+      "resolved": "https://registry.npmjs.org/browserslist/-/browserslist-4.29.6.tgz",
+      "integrity": "sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==",
+      "dev": true,
+      "funding": [
+        {
+          "type": "opencollective",
+          "url": "https://opencollective.com/browserslist"
+        },
+        {
+          "type": "tidelift",
+          "url": "https://tidelift.com/funding/github/npm/browserslist"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/sponsors/ai"
+        }
+      ],
+      "license": "MIT",
+      "dependencies": {
+        "baseline-browser-mapping": "^2.11.37",
+        "caniuse-lite": "^1.0.30001826",
+        "electron-to-chromium": "^1.5.486",
+        "node-releases": "^2.0.64",
+        "update-browserslist-db": "^1.4.0"
+      },
+      "bin": {
+        "browserslist": "cli.js"
+      },
+      "engines": {
+        "node": "^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7"
+      }
+    },
+    "node_modules/caniuse-lite": {
+      "version": "1.0.30001833",
+      "resolved": "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001833.tgz",
+      "integrity": "sha512-XJcnnYFV24XmwtjzSWuL0kXxIzVT7o7V3FQevoF/jfMn4AYLhr3FGXAzUwyS82mXyVW6X9i9rb4SgB/jUPPYFA==",
+      "dev": true,
+      "funding": [
+        {
+          "type": "opencollective",
+          "url": "https://opencollective.com/browserslist"
+        },
+        {
+          "type": "tidelift",
+          "url": "https://tidelift.com/funding/github/npm/caniuse-lite"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/sponsors/ai"
+        }
+      ],
+      "license": "CC-BY-4.0"
+    },
+    "node_modules/convert-source-map": {
+      "version": "2.0.0",
+      "resolved": "https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz",
+      "integrity": "sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==",
+      "dev": true,
+      "license": "MIT"
+    },
+    "node_modules/cookie": {
+      "version": "1.1.1",
+      "resolved": "https://registry.npmjs.org/cookie/-/cookie-1.1.1.tgz",
+      "integrity": "sha512-ei8Aos7ja0weRpFzJnEA9UHJ/7XQmqglbRwnf2ATjcB9Wq874VKH9kfjjirM6UhU2/E5fFYadylyhFldcqSidQ==",
+      "license": "MIT",
+      "engines": {
+        "node": ">=18"
+      },
+      "funding": {
+        "type": "opencollective",
+        "url": "https://opencollective.com/express"
+      }
+    },
+    "node_modules/debug": {
+      "version": "4.4.3",
+      "resolved": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+      "integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "ms": "^2.1.3"
+      },
+      "engines": {
+        "node": ">=6.0"
+      },
+      "peerDependenciesMeta": {
+        "supports-color": {
+          "optional": true
+        }
+      }
+    },
+    "node_modules/electron-to-chromium": {
+      "version": "1.5.506",
+      "resolved": "https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.506.tgz",
+      "integrity": "sha512-JhFskueBono6E/zOUXtRaCigBZ/jMcHXk5xhm3yIoQxTTSjmtff89uj8JbI7xUxRYuTJ5FhArUlfqF1MkD+wjw==",
+      "dev": true,
+      "license": "ISC"
+    },
+    "node_modules/esbuild": {
+      "version": "0.21.5",
+      "resolved": "https://registry.npmjs.org/esbuild/-/esbuild-0.21.5.tgz",
+      "integrity": "sha512-mg3OPMV4hXywwpoDxu3Qda5xCKQi+vCTZq8S9J/EpkhB2HzKXq4SNFZE3+NK93JYxc8VMSep+lOUSC/RVKaBqw==",
+      "dev": true,
+      "hasInstallScript": true,
+      "license": "MIT",
+      "bin": {
+        "esbuild": "bin/esbuild"
+      },
+      "engines": {
+        "node": ">=12"
+      },
+      "optionalDependencies": {
+        "@esbuild/aix-ppc64": "0.21.5",
+        "@esbuild/android-arm": "0.21.5",
+        "@esbuild/android-arm64": "0.21.5",
+        "@esbuild/android-x64": "0.21.5",
+        "@esbuild/darwin-arm64": "0.21.5",
+        "@esbuild/darwin-x64": "0.21.5",
+        "@esbuild/freebsd-arm64": "0.21.5",
+        "@esbuild/freebsd-x64": "0.21.5",
+        "@esbuild/linux-arm": "0.21.5",
+        "@esbuild/linux-arm64": "0.21.5",
+        "@esbuild/linux-ia32": "0.21.5",
+        "@esbuild/linux-loong64": "0.21.5",
+        "@esbuild/linux-mips64el": "0.21.5",
+        "@esbuild/linux-ppc64": "0.21.5",
+        "@esbuild/linux-riscv64": "0.21.5",
+        "@esbuild/linux-s390x": "0.21.5",
+        "@esbuild/linux-x64": "0.21.5",
+        "@esbuild/netbsd-x64": "0.21.5",
+        "@esbuild/openbsd-x64": "0.21.5",
+        "@esbuild/sunos-x64": "0.21.5",
+        "@esbuild/win32-arm64": "0.21.5",
+        "@esbuild/win32-ia32": "0.21.5",
+        "@esbuild/win32-x64": "0.21.5"
+      }
+    },
+    "node_modules/escalade": {
+      "version": "3.2.0",
+      "resolved": "https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz",
+      "integrity": "sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==",
+      "dev": true,
+      "license": "MIT",
+      "engines": {
+        "node": ">=6"
+      }
+    },
+    "node_modules/fsevents": {
+      "version": "2.3.3",
+      "resolved": "https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz",
+      "integrity": "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==",
+      "dev": true,
+      "hasInstallScript": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "darwin"
+      ],
+      "engines": {
+        "node": "^8.16.0 || ^10.6.0 || >=11.0.0"
+      }
+    },
+    "node_modules/gensync": {
+      "version": "1.0.0-beta.2",
+      "resolved": "https://registry.npmjs.org/gensync/-/gensync-1.0.0-beta.2.tgz",
+      "integrity": "sha512-3hN7NaskYvMDLQY55gnW3NQ+mesEAepTqlg+VEbj7zzqEMBVNhzcGYYeqFo/TlYz6eQiFcp1HcsCZO+nGgS8zg==",
+      "dev": true,
+      "license": "MIT",
+      "engines": {
+        "node": ">=6.9.0"
+      }
+    },
+    "node_modules/js-tokens": {
+      "version": "4.0.0",
+      "resolved": "https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz",
+      "integrity": "sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==",
+      "license": "MIT"
+    },
+    "node_modules/jsesc": {
+      "version": "3.1.0",
+      "resolved": "https://registry.npmjs.org/jsesc/-/jsesc-3.1.0.tgz",
+      "integrity": "sha512-/sM3dO2FOzXjKQhJuo0Q173wf2KOo8t4I8vHy6lF9poUp7bKT0/NHE8fPX23PwfhnykfqnC2xRxOnVw5XuGIaA==",
+      "dev": true,
+      "license": "MIT",
+      "bin": {
+        "jsesc": "bin/jsesc"
+      },
+      "engines": {
+        "node": ">=6"
+      }
+    },
+    "node_modules/json5": {
+      "version": "2.2.3",
+      "resolved": "https://registry.npmjs.org/json5/-/json5-2.2.3.tgz",
+      "integrity": "sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++KpzrylJwSW98t3Nk+U8XOl8FWKOgwtzdb8lXGf6zYwDUzeHMWfxasyg==",
+      "dev": true,
+      "license": "MIT",
+      "bin": {
+        "json5": "lib/cli.js"
+      },
+      "engines": {
+        "node": ">=6"
+      }
+    },
+    "node_modules/loose-envify": {
+      "version": "1.4.0",
+      "resolved": "https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz",
+      "integrity": "sha512-lyuxPGr/Wfhrlem2CL/UcnUc1zcqKAImBDzukY7Y5F/yQiNdko6+fRLevlw1HgMySw7f611UIY408EtxRSoK3Q==",
+      "license": "MIT",
+      "dependencies": {
+        "js-tokens": "^3.0.0 || ^4.0.0"
+      },
+      "bin": {
+        "loose-envify": "cli.js"
+      }
+    },
+    "node_modules/lru-cache": {
+      "version": "5.1.1",
+      "resolved": "https://registry.npmjs.org/lru-cache/-/lru-cache-5.1.1.tgz",
+      "integrity": "sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==",
+      "dev": true,
+      "license": "ISC",
+      "dependencies": {
+        "yallist": "^3.0.2"
+      }
+    },
+    "node_modules/lucide-react": {
+      "version": "1.92.0",
+      "resolved": "https://registry.npmjs.org/lucide-react/-/lucide-react-1.92.0.tgz",
+      "integrity": "sha512-132BJrvYBJKRNpi7NKbtgc/Lop5ZUIHf4QgbAObkyl3BJm14dozoOuTwxqjOitOqmaPL826wo3705qgeJmbiDQ==",
+      "license": "ISC",
+      "peerDependencies": {
+        "@types/react": "*",
+        "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+      },
+      "peerDependenciesMeta": {
+        "@types/react": {
+          "optional": true
+        }
+      }
+    },
+    "node_modules/ms": {
+      "version": "2.1.3",
+      "resolved": "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz",
+      "integrity": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==",
+      "dev": true,
+      "license": "MIT"
+    },
+    "node_modules/nanoid": {
+      "version": "3.3.20",
+      "resolved": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz",
+      "integrity": "sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==",
+      "dev": true,
+      "funding": [
+        {
+          "type": "github",
+          "url": "https://github.com/sponsors/ai"
+        }
+      ],
+      "license": "MIT",
+      "bin": {
+        "nanoid": "bin/nanoid.cjs"
+      },
+      "engines": {
+        "node": "^10 || ^12 || ^13.7 || ^14 || >=15.0.1"
+      }
+    },
+    "node_modules/node-releases": {
+      "version": "2.0.69",
+      "resolved": "https://registry.npmjs.org/node-releases/-/node-releases-2.0.69.tgz",
+      "integrity": "sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==",
+      "dev": true,
+      "license": "MIT",
+      "engines": {
+        "node": ">=18"
+      }
+    },
+    "node_modules/picocolors": {
+      "version": "1.1.1",
+      "resolved": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz",
+      "integrity": "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==",
+      "dev": true,
+      "license": "ISC"
+    },
+    "node_modules/postcss": {
+      "version": "8.5.35",
+      "resolved": "https://registry.npmjs.org/postcss/-/postcss-8.5.35.tgz",
+      "integrity": "sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==",
+      "dev": true,
+      "funding": [
+        {
+          "type": "opencollective",
+          "url": "https://opencollective.com/postcss/"
+        },
+        {
+          "type": "tidelift",
+          "url": "https://tidelift.com/funding/github/npm/postcss"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/sponsors/ai"
+        }
+      ],
+      "license": "MIT",
+      "dependencies": {
+        "nanoid": "^3.3.20",
+        "picocolors": "^1.1.1",
+        "source-map-js": "^1.3.0"
+      },
+      "engines": {
+        "node": "^10 || ^12 || >=14"
+      }
+    },
+    "node_modules/react": {
+      "version": "18.3.1",
+      "resolved": "https://registry.npmjs.org/react/-/react-18.3.1.tgz",
+      "integrity": "sha512-wS+hAgJShR0KhEvPJArfuPVN1+Hz1t0Y6n5jLrGQbkb4urgPE/0Rve+1kMB1v/oWgHgm4WIcV+i7F2pTVj+2iQ==",
+      "license": "MIT",
+      "dependencies": {
+        "loose-envify": "^1.1.0"
+      },
+      "engines": {
+        "node": ">=0.10.0"
+      }
+    },
+    "node_modules/react-dom": {
+      "version": "18.3.1",
+      "resolved": "https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz",
+      "integrity": "sha512-5m4nQKp+rZRb09LNH59GM4BxTh9251/ylbKIbpe7TpGxfJ+9kv6BLkLBXIjjspbgbnIBNqlI23tRnTWT0snUIw==",
+      "license": "MIT",
+      "dependencies": {
+        "loose-envify": "^1.1.0",
+        "scheduler": "^0.23.2"
+      },
+      "peerDependencies": {
+        "react": "^18.3.1"
+      }
+    },
+    "node_modules/react-refresh": {
+      "version": "0.14.2",
+      "resolved": "https://registry.npmjs.org/react-refresh/-/react-refresh-0.14.2.tgz",
+      "integrity": "sha512-jCvmsr+1IUSMUyzOkRcvnVbX3ZYC6g9TDrDbFuFmRDq7PD4yaGbLKNQL6k2jnArV8hjYxh7hVhAZB6s9HDGpZA==",
+      "dev": true,
+      "license": "MIT",
+      "engines": {
+        "node": ">=0.10.0"
+      }
+    },
+    "node_modules/react-router": {
+      "version": "7.18.7",
+      "resolved": "https://registry.npmjs.org/react-router/-/react-router-7.18.7.tgz",
+      "integrity": "sha512-nXl672FFobymVY/Ywbo0DnlXV/+VXOB5pOslCeuVqoegwwL7sau2yASdyGoWHvPRxAoqUBrAiFZRdli4nT7Wow==",
+      "license": "MIT",
+      "dependencies": {
+        "cookie": "^1.0.1",
+        "set-cookie-parser": "^2.6.0"
+      },
+      "engines": {
+        "node": ">=20.0.0"
+      },
+      "peerDependencies": {
+        "@types/react": ">=18",
+        "react": ">=18",
+        "react-dom": ">=18"
+      },
+      "peerDependenciesMeta": {
+        "@types/react": {
+          "optional": true
+        },
+        "react-dom": {
+          "optional": true
+        }
+      }
+    },
+    "node_modules/react-router-dom": {
+      "version": "7.18.7",
+      "resolved": "https://registry.npmjs.org/react-router-dom/-/react-router-dom-7.18.7.tgz",
+      "integrity": "sha512-EBWBKV1TjvScebAIvidowN0Bfh9Bg7p54IDBRVJkFXz0wBKTBblDNLxUvCewx/GdzTiC7VWV/MOjWqsLWEMygA==",
+      "license": "MIT",
+      "dependencies": {
+        "react-router": "7.18.7"
+      },
+      "engines": {
+        "node": ">=20.0.0"
+      },
+      "peerDependencies": {
+        "react": ">=18",
+        "react-dom": ">=18"
+      }
+    },
+    "node_modules/rollup": {
+      "version": "4.71.0",
+      "resolved": "https://registry.npmjs.org/rollup/-/rollup-4.71.0.tgz",
+      "integrity": "sha512-cQt7DdTdN2RZQ7zaGNMh9mJDAo2pP4KoX+WCp7Ud9Cr2I95VQf/WRHBcykiSh2q4lRri8Botoc1hZ1o6hJ17nQ==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "@types/estree": "^1.0.11"
+      },
+      "bin": {
+        "rollup": "dist/bin/rollup"
+      },
+      "engines": {
+        "node": ">=18.0.0",
+        "npm": ">=8.0.0"
+      },
+      "optionalDependencies": {
+        "@rollup/rollup-android-arm-eabi": "4.71.0",
+        "@rollup/rollup-android-arm64": "4.71.0",
+        "@rollup/rollup-android-x64": "4.71.0",
+        "@rollup/rollup-darwin-arm64": "4.71.0",
+        "@rollup/rollup-darwin-x64": "4.71.0",
+        "@rollup/rollup-freebsd-arm64": "4.71.0",
+        "@rollup/rollup-freebsd-x64": "4.71.0",
+        "@rollup/rollup-linux-arm-gnueabihf": "4.71.0",
+        "@rollup/rollup-linux-arm-musleabihf": "4.71.0",
+        "@rollup/rollup-linux-arm64-gnu": "4.71.0",
+        "@rollup/rollup-linux-arm64-musl": "4.71.0",
+        "@rollup/rollup-linux-loong64-gnu": "4.71.0",
+        "@rollup/rollup-linux-loong64-musl": "4.71.0",
+        "@rollup/rollup-linux-ppc64-gnu": "4.71.0",
+        "@rollup/rollup-linux-ppc64-musl": "4.71.0",
+        "@rollup/rollup-linux-riscv64-gnu": "4.71.0",
+        "@rollup/rollup-linux-riscv64-musl": "4.71.0",
+        "@rollup/rollup-linux-s390x-gnu": "4.71.0",
+        "@rollup/rollup-linux-x64-gnu": "4.71.0",
+        "@rollup/rollup-linux-x64-musl": "4.71.0",
+        "@rollup/rollup-openbsd-x64": "4.71.0",
+        "@rollup/rollup-openharmony-arm64": "4.71.0",
+        "@rollup/rollup-win32-arm64-msvc": "4.71.0",
+        "@rollup/rollup-win32-ia32-msvc": "4.71.0",
+        "@rollup/rollup-win32-x64-gnu": "4.71.0",
+        "@rollup/rollup-win32-x64-msvc": "4.71.0",
+        "fsevents": "~2.3.2"
+      }
+    },
+    "node_modules/scheduler": {
+      "version": "0.23.2",
+      "resolved": "https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz",
+      "integrity": "sha512-UOShsPwz7NrMUqhR6t0hWjFduvOzbtv7toDH1/hIrfRNIDBnnBWd0CwJTGvTpngVlmwGCdP9/Zl/tVrDqcuYzQ==",
+      "license": "MIT",
+      "dependencies": {
+        "loose-envify": "^1.1.0"
+      }
+    },
+    "node_modules/semver": {
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
+      "dev": true,
+      "license": "ISC",
+      "bin": {
+        "semver": "bin/semver.js"
+      }
+    },
+    "node_modules/set-cookie-parser": {
+      "version": "2.7.3",
+      "resolved": "https://registry.npmjs.org/set-cookie-parser/-/set-cookie-parser-2.7.3.tgz",
+      "integrity": "sha512-irZHtTqurLna57KQG/s+fzOwv/J6XSH4cs8M/vsrY3uCaQ3S6+QJguAH0WdN47SXlk82voMZ4naWMQf8fdEoIg==",
+      "license": "MIT"
+    },
+    "node_modules/source-map-js": {
+      "version": "1.3.0",
+      "resolved": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.3.0.tgz",
+      "integrity": "sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==",
+      "dev": true,
+      "license": "BSD-3-Clause",
+      "engines": {
+        "node": ">=6.0.0"
+      }
+    },
+    "node_modules/update-browserslist-db": {
+      "version": "1.4.0",
+      "resolved": "https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.4.0.tgz",
+      "integrity": "sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==",
+      "dev": true,
+      "funding": [
+        {
+          "type": "opencollective",
+          "url": "https://opencollective.com/browserslist"
+        },
+        {
+          "type": "tidelift",
+          "url": "https://tidelift.com/funding/github/npm/browserslist"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/sponsors/ai"
+        }
+      ],
+      "license": "MIT",
+      "dependencies": {
+        "escalade": "^3.2.0",
+        "picocolors": "^1.1.1"
+      },
+      "bin": {
+        "update-browserslist-db": "cli.js"
+      },
+      "peerDependencies": {
+        "browserslist": ">= 4.21.0"
+      }
+    },
+    "node_modules/vite": {
+      "version": "5.4.11",
+      "resolved": "https://registry.npmjs.org/vite/-/vite-5.4.11.tgz",
+      "integrity": "sha512-c7jFQRklXua0mTzneGW9QVyxFjUgwcihC4bXEtujIo2ouWCe1Ajt/amn2PCxYnhYfd5k09JX3SB7OYWFKYqj8Q==",
+      "dev": true,
+      "license": "MIT",
+      "dependencies": {
+        "esbuild": "^0.21.3",
+        "postcss": "^8.4.43",
+        "rollup": "^4.20.0"
+      },
+      "bin": {
+        "vite": "bin/vite.js"
+      },
+      "engines": {
+        "node": "^18.0.0 || >=20.0.0"
+      },
+      "funding": {
+        "url": "https://github.com/vitejs/vite?sponsor=1"
+      },
+      "optionalDependencies": {
+        "fsevents": "~2.3.3"
+      },
+      "peerDependencies": {
+        "@types/node": "^18.0.0 || >=20.0.0",
+        "less": "*",
+        "lightningcss": "^1.21.0",
+        "sass": "*",
+        "sass-embedded": "*",
+        "stylus": "*",
+        "sugarss": "*",
+        "terser": "^5.4.0"
+      },
+      "peerDependenciesMeta": {
+        "@types/node": {
+          "optional": true
+        },
+        "less": {
+          "optional": true
+        },
+        "lightningcss": {
+          "optional": true
+        },
+        "sass": {
+          "optional": true
+        },
+        "sass-embedded": {
+          "optional": true
+        },
+        "stylus": {
+          "optional": true
+        },
+        "sugarss": {
+          "optional": true
+        },
+        "terser": {
+          "optional": true
+        }
+      }
+    },
+    "node_modules/yallist": {
+      "version": "3.1.1",
+      "resolved": "https://registry.npmjs.org/yallist/-/yallist-3.1.1.tgz",
+      "integrity": "sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43Tv3JoAM+s2VDAmS9NsK8GpDMLrCHPksFT7h3K6TOoUNn2pb7RoXx4g==",
+      "dev": true,
+      "license": "ISC"
+    }
+  }
+}
+
+
+===== F:\tele\minova-website\package.json =====
+{
+  "name": "minova-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.92.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "vite": "5.4.11"
+  }
+}
+
+
+===== F:\tele\minova-website\vite.config.js =====
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+export default defineConfig({ plugins: [react()] });
+
+
+===== F:\tele\minova-website\.vscode\launch.json =====
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Launch Chrome against localhost",
+            "url": "http://localhost:8080",
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}
+
+===== F:\tele\minova-website\src\App.jsx =====
+
+import { Routes, Route } from 'react-router-dom';
+
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import About from './components/About';
+import Services from './components/Services';
+import Gallery from "./components/gallery";
+import Process from './components/Process';
+import Contact from './components/Contact';
+import Footer from './components/Footer';
+
+import VoiceProcess from './pages/VoiceProcess';
+import Internships from './pages/Internships';
+
+function Home() {
+  return (
+    <>
+      <Navbar />
+      <Hero />
+      <About />
+      <Services />
+      <Gallery />
+      <Process />
+      <Contact />
+      <Footer />
+    </>
+  );
+}
+
+function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/voice-process" element={<VoiceProcess />} />
+      <Route path="/internships" element={<Internships />} />
+    </Routes>
+  );
+}
+
+export default App;
+
+
+===== F:\tele\minova-website\src\main.jsx =====
+
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { BrowserRouter } from 'react-router-dom';
+
+import App from './App.jsx';
+import './styles/index.css';
+
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <React.StrictMode>
+    <BrowserRouter>
+      <App />
+    </BrowserRouter>
+  </React.StrictMode>
+);
+
+
+===== F:\tele\minova-website\src\components\About.css =====
+
+.about-section {
+  padding: 90px 20px;
+  background: #f5faff;
+}
+
+.about-section .wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.about-header {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 65px;
+}
+
+.about-tag {
+  display: inline-block;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.about-header h2 {
+  color: var(--dark);
+  font-size: 37px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 15px;
+}
+
+.about-header h2 span {
+  color: var(--sky);
+}
+
+.about-header p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+
+.about-intro {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 55px;
+  align-items: center;
+  margin-bottom: 85px;
+}
+
+.intro-content h3 {
+  color: var(--dark);
+  font-size: 29px;
+  line-height: 1.4;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+.intro-content h3 span {
+  color: var(--sky);
+}
+
+.intro-content p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.highlight-card {
+  background: #ffffff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  border: 1px solid #e2eaf2;
+  transition: all 0.3s ease;
+}
+
+.highlight-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--sky);
+  box-shadow: 0 10px 25px rgba(6, 36, 92, 0.09);
+}
+
+.highlight-card span {
+  display: block;
+  color: var(--sky);
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.highlight-card h4 {
+  color: var(--dark);
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.highlight-card p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+
+.founder-section {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto 80px;
+
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 45px;
+  align-items: center;
+}
+
+
+.founder-image {
+  width: 100%;
+  height: 380px;
+  overflow: hidden;
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(6, 36, 92, 0.12);
+}
+
+.founder-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+
+.founder-content h3 {
+  color: var(--dark);
+  font-size: 31px;
+  font-weight: 800;
+  margin: 10px 0;
+}
+
+.founder-content h4 {
+  color: var(--sky);
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.founder-content p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.9;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+
+.vision-mission {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  max-width: 1050px;
+  margin: 0 auto 65px;
+}
+
+.vision-card,
+.mission-card {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 14px;
+  border: 1px solid #e2eaf2;
+  box-shadow: 0 8px 25px rgba(6, 36, 92, 0.05);
+  transition: all 0.3s ease;
+}
+
+.vision-card:hover,
+.mission-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--sky);
+  box-shadow: 0 12px 30px rgba(6, 36, 92, 0.10);
+}
+
+.vm-number {
+  display: block;
+  color: var(--sky);
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.vm-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.vm-line {
+  width: 5px;
+  height: 27px;
+  background: var(--sky);
+  border-radius: 5px;
+}
+
+.vm-heading h3 {
+  color: var(--dark);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.vision-card p,
+.mission-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+
+.cofounder-section {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 35px 20px;
+  text-align: center;
+
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e2eaf2;
+
+  box-shadow: 0 8px 25px rgba(6, 36, 92, 0.05);
+  transition: all 0.3s ease;
+}
+
+.cofounder-section:hover {
+  transform: translateY(-5px);
+  border-color: var(--sky);
+  box-shadow: 0 12px 30px rgba(6, 36, 92, 0.10);
+}
+
+.cofounder-section h3 {
+  color: var(--dark);
+  font-size: 25px;
+  font-weight: 800;
+  margin: 8px 0 12px;
+}
+
+.cofounder-section h4 {
+  color: var(--sky);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+@media (max-width: 992px) {
+
+  .about-intro {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .founder-section {
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .founder-image {
+    height: 350px;
+  }
+
+}
+
+
+@media (max-width: 768px) {
+
+  .about-section {
+    padding: 60px 18px;
+  }
+
+  .about-header {
+    margin-bottom: 40px;
+  }
+
+  .about-header h2 {
+    font-size: 29px;
+  }
+
+  .about-header p {
+    font-size: 14px;
+  }
+
+
+  .about-intro {
+    gap: 30px;
+    margin-bottom: 55px;
+  }
+
+  .intro-content h3 {
+    font-size: 25px;
+  }
+
+  .intro-content p {
+    font-size: 14px;
+  }
+
+  .about-highlights {
+    gap: 12px;
+  }
+
+  .highlight-card {
+    padding: 20px 15px;
+  }
+
+
+  .founder-section {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-bottom: 50px;
+    text-align: center;
+  }
+
+  .founder-image {
+    width: 100%;
+    max-width: 320px;
+    height: 350px;
+    margin: 0 auto;
+  }
+
+  .founder-content h3 {
+    font-size: 26px;
+  }
+
+  .founder-content h4 {
+    font-size: 15px;
+  }
+
+  .founder-content p {
+    font-size: 14px;
+  }
+
+
+  .vision-mission {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 45px;
+  }
+
+  .vision-card,
+  .mission-card {
+    padding: 28px;
+  }
+
+  .vm-heading h3 {
+    font-size: 23px;
+  }
+
+
+  .cofounder-section {
+    padding: 28px 18px;
+  }
+
+  .cofounder-section h3 {
+    font-size: 23px;
+  }
+
+  .cofounder-section h4 {
+    font-size: 18px;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .about-section {
+    padding: 50px 15px;
+  }
+
+  .about-header h2 {
+    font-size: 25px;
+  }
+
+  .about-tag {
+    font-size: 11px;
+  }
+
+  .intro-content h3 {
+    font-size: 22px;
+  }
+
+  .about-highlights {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .highlight-card h4 {
+    font-size: 15px;
+  }
+
+  .highlight-card p {
+    font-size: 12px;
+  }
+
+  .founder-image {
+    max-width: 280px;
+    height: 320px;
+  }
+
+  .founder-content h3 {
+    font-size: 23px;
+  }
+
+  .founder-content p {
+    font-size: 13px;
+  }
+
+  .vision-card,
+  .mission-card {
+    padding: 22px;
+  }
+
+  .vm-number {
+    font-size: 25px;
+  }
+
+  .vm-heading h3 {
+    font-size: 21px;
+  }
+
+  .vision-card p,
+  .mission-card p {
+    font-size: 14px;
+  }
+
+  .cofounder-section h4 {
+    font-size: 17px;
+  }
+
+}
+.founder-section {
+  background: linear-gradient(135deg, #eaf6ff, #dff2ff);
+  padding: 40px;
+  border: 1px solid #cceaff;
+  border-radius: 20px;
+  margin: 60px 0;
+  box-shadow: 0 10px 30px rgba(22, 169, 245, 0.08);
+}
+
+
+.founder-image {
+  width: 100%;
+  height: 380px;
+  overflow: hidden;
+  border-radius: 15px;
+  background: transparent;
+  box-shadow: none;
+  border: none;
+}
+
+.founder-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  background: transparent;
+}
+
+.about-collab {
+  margin: 15px 0 22px;
+  text-align: center;
+}
+
+.about-collab span {
+  display: block;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 7px;
+}
+
+.about-collab h3 {
+  display: inline-block;
+  color: #0b47a8;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.about-collab h3::after {
+  content: "";
+  display: block;
+  width: 55px;
+  height: 3px;
+  margin: 8px auto 0;
+  background: #16a9f5;
+  border-radius: 10px;
+}
+
+@media (max-width: 480px) {
+  .about-collab h3 {
+    font-size: 13px;
+    letter-spacing: 1px;
+  }
+
+  .about-collab span {
+    font-size: 10px;
+  }
+}
+
+.cofounder-section {
+  margin-bottom: 35px;
+}
+
+.vision-mission {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.about-section {
+  padding-bottom: 35px;
+}
+
+.services-section {
+  padding-top: 45px;
+}
+
+@media (max-width: 600px) {
+  .cofounder-section {
+    margin-bottom: 25px;
+  }
+
+  .vision-mission {
+    margin-bottom: 15px;
+  }
+
+  .about-section {
+    padding-bottom: 25px;
+  }
+
+  .services-section {
+    padding-top: 35px;
+  }
+}
+
+===== F:\tele\minova-website\src\components\About.jsx =====
+
+import founderImage from '../assets/gokul.png';
+import './About.css';
+
+export default function About() {
+  return (
+    <section id="about" className="about-section">
+      <div className="wrap">
+
+        <div className="about-header">
+          <span className="about-tag">
+            ABOUT MINOVA TECHNOLOGIES
+          </span>
+
+          <div className="about-collab">
+    <span>IN COLLABORATION WITH</span>
+    <h3>INDOCAMPAS TECH PRIVATE LIMITED</h3>
+  </div>
+
+          <h2>
+            Empowering People, <span>Growing Businesses</span>
+          </h2>
+
+          <p>
+            Your trusted partner for professional business
+            solutions, technology services, and career opportunities.
+          </p>
+        </div>
+
+        <div className="about-intro">
+
+          <div className="intro-content">
+            <span className="about-tag">WHO WE ARE</span>
+
+            <h3>
+              Building Opportunities Through
+              <span> Innovation & Excellence</span>
+            </h3>
+
+            <p>
+              Minova Technologies is committed to providing
+              reliable, professional, and innovative business
+              solutions. We focus on helping businesses improve
+              their operations while creating valuable
+              opportunities for individuals to develop their skills.
+            </p>
+
+            <p>
+              Our services include Voice Process, Non-Voice Process,
+              IT Services, and Non-IT Services. We bring together
+              technology, skilled professionals, and business
+              expertise to deliver quality solutions that support
+              business growth.
+            </p>
+
+            <p>
+              At Minova Technologies, we believe in teamwork,
+              continuous learning, customer satisfaction, and
+              building long-term relationships with our clients
+              and partners.
+            </p>
+          </div>
+
+          <div className="about-highlights">
+
+            <div className="highlight-card">
+              <span>01</span>
+              <h4>Quality Services</h4>
+              <p>
+                Delivering reliable and professional solutions.
+              </p>
+            </div>
+
+            <div className="highlight-card">
+              <span>02</span>
+              <h4>Skilled Team</h4>
+              <p>
+                Encouraging learning, talent, and teamwork.
+              </p>
+            </div>
+
+            <div className="highlight-card">
+              <span>03</span>
+              <h4>Business Growth</h4>
+              <p>
+                Supporting businesses with effective solutions.
+              </p>
+            </div>
+
+            <div className="highlight-card">
+              <span>04</span>
+              <h4>Innovation</h4>
+              <p>
+                Adapting to new ideas and technologies.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        <div className="founder-section">
+
+          <div className="founder-image">
+            <img
+              src={founderImage}
+              alt="Founder of Minova Technologies"
+            />
+          </div>
+
+          <div className="founder-content">
+
+            <span className="about-tag">
+              OUR FOUNDER
+            </span>
+
+            <h3>Gokulakrishnan K</h3>
+
+            <h4>Founder – Minova Technologies</h4>
+
+            <p>
+              "At Minova Technologies, our goal is to create
+              opportunities, develop skills, and deliver reliable
+              business solutions. We believe that every individual
+              has the potential to grow, and every business deserves
+              the right support to succeed."
+            </p>
+
+            <p>
+              "Through innovation, teamwork, and continuous learning,
+              we aim to build a platform that connects talent with
+              opportunities and helps businesses move forward.
+              Our commitment is to create meaningful growth and
+              long-term relationships with our clients and partners."
+            </p>
+
+          </div>
+        </div>
+
+  
+        <div className="cofounder-section">
+
+          <span className="about-tag">
+            OUR LEADERSHIP
+          </span>
+
+          <h3>Co-Founder</h3>
+
+          <h4>Jasmine M</h4>
+
+        </div>
+
+        
+        <div className="vision-mission">
+
+          <div className="vision-card">
+
+            <span className="vm-number">01</span>
+
+            <div className="vm-heading">
+              <span className="vm-line"></span>
+              <h3>Our Vision</h3>
+            </div>
+
+            <p>
+              To become a trusted and leading business solutions
+              provider by empowering individuals, supporting
+              organizations, and creating opportunities through
+              innovation, technology, and professional excellence.
+              We envision a future where talent and businesses
+              grow together and achieve greater success.
+            </p>
+
+          </div>
+
+          <div className="mission-card">
+
+            <span className="vm-number">02</span>
+
+            <div className="vm-heading">
+              <span className="vm-line"></span>
+              <h3>Our Mission</h3>
+            </div>
+
+            <p>
+              Our mission is to deliver high-quality Voice Process,
+              Non-Voice Process, IT, and Non-IT services while
+              developing skilled professionals and providing
+              dependable business support. We strive to build
+              strong partnerships, maintain service excellence,
+              encourage continuous improvement, and create
+              sustainable growth for our clients and team.
+            </p>
+
+          </div>
+
+        </div>
+
+        
+
+      </div>
+    </section>
+  );
+}
+
+
+===== F:\tele\minova-website\src\components\contact.css =====
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.contact-info h2 {
+  margin-bottom: 10px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.contact-icon {
+  min-width: 45px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(22, 169, 245, 0.15);
+  color: #16a9f5;
+  border-radius: 12px;
+}
+
+.contact-icon svg {
+  width: 22px;
+  height: 22px;
+  stroke-width: 2;
+}
+
+.contact-item h4 {
+  color: #16a9f5;
+  font-size: 15px;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.contact-item p {
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.contact-info .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  text-decoration: none;
+}
+
+
+@media (max-width: 600px) {
+  .contact-item {
+    gap: 12px;
+  }
+
+  .contact-icon {
+    min-width: 40px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .contact-item p {
+    font-size: 13px;
+  }
+}
+
+
+/* Clickable contact details */
+
+.contact-link {
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+  transform: translateX(5px);
+}
+
+.contact-link:hover h4 {
+  color: #ffffff;
+}
+
+.contact-link:hover .contact-icon {
+  background: #16a9f5;
+  color: #ffffff;
+}
+
+/* Keep existing contact styles */
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.contact-info h2 {
+  margin-bottom: 10px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.contact-icon {
+  min-width: 45px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(22, 169, 245, 0.15);
+  color: #16a9f5;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.contact-icon svg {
+  width: 22px;
+  height: 22px;
+  stroke-width: 2;
+}
+
+.contact-item h4 {
+  color: #16a9f5;
+  font-size: 15px;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.contact-item p {
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.contact-info .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .contact-item {
+    gap: 12px;
+  }
+
+  .contact-icon {
+    min-width: 40px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .contact-item p {
+    font-size: 13px;
+  }
+}
+
+
+===== F:\tele\minova-website\src\components\Contact.jsx =====
+
+import { company } from '../data/content';
+import {
+  MapPin,
+  Phone,
+  Mail,
+  Clock
+} from 'lucide-react';
+
+import './contact.css';
+
+export default function Contact() {
+  const send = (e) => {
+    e.preventDefault();
+
+    const d = new FormData(e.target);
+
+    const body = `Name: ${d.get('name')}
+Phone: ${d.get('phone')}
+
+${d.get('message')}`;
+
+    window.location.href = `mailto:${company.email}?subject=Website enquiry&body=${encodeURIComponent(body)}`;
+  };
+
+  // WhatsApp number - country code included
+  const whatsappNumber = company.phone.replace(/\D/g, '');
+
+  return (
+    <section id="contact" className="section dark">
+      <div className="wrap two">
+
+        <div className="contact-info">
+          <h2>Talk to us</h2>
+
+          {/* LOCATION */}
+          <a
+            className="contact-item contact-link"
+            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(company.address)}`}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <div className="contact-icon">
+              <MapPin />
+            </div>
+            <div>
+              <h4>Our Address</h4>
+              <p>{company.address}</p>
+            </div>
+          </a>
+
+          {/* WHATSAPP */}
+          <a
+            className="contact-item contact-link"
+            href={`https://wa.me/${whatsappNumber}`}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <div className="contact-icon">
+              <Phone />
+            </div>
+            <div>
+              <h4>Phone Number</h4>
+              <p>{company.phone}</p>
+            </div>
+          </a>
+
+          {/* EMAIL */}
+          <a
+            className="contact-item contact-link"
+            href={`mailto:${company.email}`}
+          >
+            <div className="contact-icon">
+              <Mail />
+            </div>
+            <div>
+              <h4>Email Address</h4>
+              <p>{company.email}</p>
+            </div>
+          </a>
+
+          {/* WORKING HOURS */}
+          <div className="contact-item">
+            <div className="contact-icon">
+              <Clock />
+            </div>
+            <div>
+              <h4>Working Hours</h4>
+              <p>{company.hours}</p>
+            </div>
+          </div>
+
+          <a
+            className="btn"
+            target="_blank"
+            rel="noreferrer"
+            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(company.address)}`}
+          >
+            <MapPin size={18} />
+            Open in Google Maps
+          </a>
+        </div>
+
+        <form onSubmit={send}>
+          <label>
+            Name
+            <input name="name" required />
+          </label>
+
+          <label>
+            Phone
+            <input name="phone" type="tel" required />
+          </label>
+
+          <label>
+            What work do you need help with?
+            <textarea name="message" rows="4" required />
+          </label>
+
+          <button className="btn" type="submit">
+            Open email to send
+          </button>
+        </form>
+
+      </div>
+    </section>
+  );
+}
+
+
+===== F:\tele\minova-website\src\components\Footer.jsx =====
+import { company } from '../data/content';
+
+export default function Footer() {
+  return (
+    <footer className="footer">
+      © {new Date().getFullYear()} {company.name}. All rights reserved.
+    </footer>
+  );
+}
+
+
+===== F:\tele\minova-website\src\components\gallery.css =====
+
+.gallery-section {
+  padding: 90px 20px;
+  background: #ffffff;
+}
+
+.gallery-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gallery-header {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 50px;
+}
+
+.gallery-label {
+  display: inline-block;
+  color: #16a9f5;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.gallery-header h2 {
+  color: #06245c;
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.gallery-header h2 span {
+  color: #16a9f5;
+}
+
+.gallery-header p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.gallery-card {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+  border-radius: 15px;
+  background: #eaf6ff;
+  box-shadow: 0 8px 25px rgba(6, 36, 92, 0.08);
+  cursor: pointer;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.1);
+}
+
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 25px;
+  background: linear-gradient(
+    to top,
+    rgba(3, 24, 58, 0.85),
+    rgba(3, 24, 58, 0.15),
+    transparent
+  );
+  transition: background 0.3s ease;
+}
+
+.gallery-overlay span {
+  color: #65c7ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.gallery-overlay h3 {
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.gallery-card:hover .gallery-overlay {
+  background: linear-gradient(
+    to top,
+    rgba(3, 24, 58, 0.9),
+    rgba(3, 24, 58, 0.25),
+    transparent
+  );
+}
+
+
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .gallery-card {
+    height: 240px;
+  }
+
+  .gallery-header h2 {
+    font-size: 30px;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .gallery-section {
+    padding: 60px 15px;
+  }
+
+  .gallery-header {
+    margin-bottom: 30px;
+  }
+
+  .gallery-header h2 {
+    font-size: 26px;
+  }
+
+  .gallery-header p {
+    font-size: 14px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .gallery-card {
+    height: 230px;
+  }
+
+  .gallery-overlay {
+    padding: 20px;
+  }
+
+  .gallery-overlay h3 {
+    font-size: 19px;
+  }
+}
+
+
+===== F:\tele\minova-website\src\components\gallery.jsx =====
+
+import './Gallery.css';
+
+const galleryImages = [
+  {
+    image: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902',
+    title: 'Team Collaboration',
+    category: 'OUR TEAM'
+  },
+  {
+    image: 'https://images.unsplash.com/photo-1524758631624-e2822e304c36',
+    title: 'Modern Workspace',
+    category: 'OUR WORKSPACE'
+  },
+  {
+    image: 'https://images.unsplash.com/photo-1552664730-d307ca884978',
+    title: 'Business Meetings',
+    category: 'TEAM MEETING'
+  },
+  {
+    image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c',
+    title: 'Team Work',
+    category: 'TEAMWORK'
+  },
+  {
+    image: 'https://images.unsplash.com/photo-1497366754035-f200968a6e72',
+    title: 'Office Environment',
+    category: 'OFFICE'
+  },
+  {
+    image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3',
+    title: 'Technology & Innovation',
+    category: 'TECHNOLOGY'
+  }
+];
+
+export default function Gallery() {
+  return (
+    <section id="gallery" className="gallery-section">
+      <div className="gallery-wrap">
+
+        <div className="gallery-header">
+          <span className="gallery-label">OUR GALLERY</span>
+
+          <h2>
+            Moments at <span>Minova Technologies</span>
+          </h2>
+
+          <p>
+            A glimpse of our workplace, teamwork, business
+            activities and technology environment.
+          </p>
+        </div>
+
+        <div className="gallery-grid">
+          {galleryImages.map((item, index) => (
+            <div className="gallery-card" key={index}>
+              <img
+                src={`${item.image}?auto=format&fit=crop&w=800&q=80`}
+                alt={item.title}
+                loading="lazy"
+              />
+
+              <div className="gallery-overlay">
+                <span>{item.category}</span>
+                <h3>{item.title}</h3>
+              </div>
+            </div>
+          ))}
+        </div>
+
+      </div>
+    </section>
+  );
+}
+
+
+===== F:\tele\minova-website\src\components\Hero.css =====
+
+.hero {
+  width: 100%;
+  min-height: calc(100vh - 65px);
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+}
+
+.hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.50);
+  z-index: 1;
+}
+
+.hero .wrap {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  color: #fff;
+  max-width: 650px;
+}
+
+.hero p {
+  color: #fff;
+  max-width: 600px;
+}
+
+.hero .btn {
+  display: inline-block;
+  margin: 20px 12px 0 0;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: calc(100vh - 60px);
+  }
+
+  .hero .wrap {
+    padding: 40px 20px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .hero .btn {
+    margin-top: 15px;
+  }
+}
+
+
+===== F:\tele\minova-website\src\components\Hero.jsx =====
+
+import { hero } from '../data/content';
+import './Hero.css';
+
+export default function Hero() {
+  return (
+    <section id="home" className="hero">
+
+  
+      <video
+        className="hero-video"
+        autoPlay
+        muted
+        loop
+        playsInline
+      >
+        <source src="/src/assets/Hero-bg.mp4" type="video/mp4" />
+      </video>
+
+      <div className="hero-overlay"></div>
+
+      <div className="wrap">
+        <h1>{hero.title}</h1>
+        <p>{hero.text}</p>
+
+        <a className="btn" href="#contact">
+          Send an enquiry
+        </a>
+
+        <a className="btn ghost" href="#services">
+          See our services
+        </a>
+      </div>
+
+    </section>
+  );
+}
+
+
+===== F:\tele\minova-website\src\components\Navbar.css =====
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  position: relative;
+  z-index: 1001;
+  border-bottom: 3px solid #079fe3;
+}
+
+.navbar-container {
+  width: 100%;
+  min-height: 65px;
+  padding: 5px 25px;
+  box-sizing: border-box;
+
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+/* LOGO LEFT SIDE */
+.navbar-logo {
+  grid-column: 1;
+  justify-self: start;
+}
+
+.navbar-logo img {
+  width: 145px;
+  height: auto;
+  display: block;
+}
+
+/* MENU CENTER */
+.nav-menu {
+  grid-column: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #172b4d;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #079fe3;
+}
+
+/* HAMBURGER */
+.menu-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  font-size: 27px;
+  color: #063b80;
+  cursor: pointer;
+}
+
+/* TABLET VIEW */
+@media screen and (max-width: 1024px) {
+
+  .navbar-container {
+    grid-template-columns: 1fr auto;
+    min-height: 60px;
+    padding: 5px 15px;
+  }
+
+/* Prevent menu from staying visible after closing */
+.nav-menu {
+  transition: opacity 0.2s ease;
+}
+
+.nav-menu:not(.active) {
+  pointer-events: none;
+}
+
+  .navbar-logo {
+    grid-column: 1;
+  }
+
+  .menu-toggle {
+    display: block;
+    grid-column: 2;
+    justify-self: end;
+    z-index: 1003;
+  }
+
+  .nav-menu {
+    display: none !important;
+
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    height: calc(100dvh - 60px);
+
+    background: #ffffff;
+
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+    gap: 0;
+    padding: 15px 0;
+    box-sizing: border-box;
+
+    z-index: 1002;
+  }
+
+  .nav-menu.active {
+    display: flex !important;
+  }
+
+  .nav-menu a {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 17px;
+    border-bottom: 1px solid #eeeeee;
+  }
+}
+
+/* MOBILE VIEW */
+@media screen and (max-width: 480px) {
+
+  .navbar-logo img {
+    width: 120px;
+  }
+
+}
+
+
+===== F:\tele\minova-website\src\components\Navbar.jsx =====
+
+import { useState, useEffect } from 'react';
+import './Navbar.css';
+
+export default function Navbar() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  // Automatically close menu when page scrolls
+  useEffect(() => {
+    const handleScroll = () => {
+      setMenuOpen(false);
+    };
+
+    if (menuOpen) {
+      window.addEventListener('scroll', handleScroll);
+    }
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, [menuOpen]);
+
+  return (
+    <header className="navbar">
+
+      <div className="navbar-container">
+
+        {/* Company Logo - Left */}
+        <div className="navbar-logo">
+          <img src="/logo.png" alt="Minova Technologies" />
+        </div>
+
+        {/* Hamburger Button */}
+        <button
+          className="menu-toggle"
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label="Toggle menu"
+          aria-expanded={menuOpen}
+        >
+          {menuOpen ? '✕' : '☰'}
+        </button>
+
+        {/* Navigation - Center */}
+        <nav className={`nav-menu ${menuOpen ? 'active' : ''}`}>
+
+          <a href="#home" onClick={() => setMenuOpen(false)}>
+            Home
+          </a>
+
+          <a href="#about" onClick={() => setMenuOpen(false)}>
+            About
+          </a>
+
+          <a href="#services" onClick={() => setMenuOpen(false)}>
+            Services
+          </a>
+
+          <a href="#gallery" onClick={() => setMenuOpen(false)}>
+            Gallery
+          </a>
+
+          <a href="#process" onClick={() => setMenuOpen(false)}>
+            Process
+          </a>
+
+          <a href="#contact" onClick={() => setMenuOpen(false)}>
+            Contact
+          </a>
+
+        </nav>
+
+      </div>
+
+    </header>
+  );
+}
+
+
+===== F:\tele\minova-website\src\components\process.css =====
+
+.process-section {
+  padding: 100px 0;
+  background: linear-gradient(180deg, #f5faff 0%, #ffffff 100%);
+  overflow: hidden;
+}
+
+.process-section .wrap {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.process-header {
+  max-width: 750px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.process-label {
+  display: inline-block;
+  padding: 9px 22px;
+  margin-bottom: 18px;
+  border-radius: 30px;
+  background: #e4f3ff;
+  color: #0879c9;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.process-header h2 {
+  color: #092b57;
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.process-header h2 span {
+  color: #129ce5;
+}
+
+.process-header p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #65758b;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+
+.process-carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.process-carousel-window {
+  width: 100%;
+  overflow: hidden;
+}
+
+.process-carousel-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.process-slide {
+  flex: 0 0 33.333333%;
+  min-width: 0;
+  padding: 15px;
+}
+
+
+.process-card {
+  height: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e5f0fa;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(10, 57, 105, 0.06);
+  transition: all 0.35s ease;
+}
+
+.process-card:hover {
+  transform: translateY(-8px);
+  border-color: #16a9f5;
+  box-shadow: 0 18px 40px rgba(10, 89, 160, 0.13);
+}
+
+
+.process-image {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background: #eaf6ff;
+}
+
+.process-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.process-card:hover .process-image img {
+  transform: scale(1.06);
+}
+
+
+.process-number {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #16a9f5, #0754b5);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 800;
+  box-shadow: 0 5px 18px rgba(11, 71, 168, 0.2);
+}
+
+
+.process-content {
+  padding: 25px 22px 30px;
+}
+
+.process-step {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #129ce5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.process-card h3 {
+  min-height: 58px;
+  margin-bottom: 12px;
+  color: #092b57;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.process-card p {
+  color: #68788c;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 5;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: #0b47a8;
+  color: #ffffff;
+  font-size: 18px;
+  cursor: pointer;
+  transform: translateY(-50%);
+  box-shadow: 0 5px 15px rgba(6, 36, 92, 0.2);
+  transition: all 0.3s ease;
+}
+
+.carousel-arrow:hover {
+  background: #16a9f5;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.prev-arrow {
+  left: -22px;
+}
+
+.next-arrow {
+  right: -22px;
+}
+
+
+.process-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.process-dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: none;
+  border-radius: 20px;
+  background: #cbdbea;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.process-dot.active {
+  width: 28px;
+  background: #16a9f5;
+}
+
+
+.process-footer {
+  max-width: 750px;
+  margin: 70px auto 0;
+  padding: 45px 30px;
+  text-align: center;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #082c61, #0869b9);
+  box-shadow: 0 15px 35px rgba(5, 57, 112, 0.16);
+}
+
+.process-footer h3 {
+  margin-bottom: 15px;
+  color: #ffffff;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.process-footer p {
+  max-width: 550px;
+  margin: 0 auto 25px;
+  color: #d8ebff;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.process-btn {
+  display: inline-block;
+  padding: 14px 32px;
+  border-radius: 30px;
+  background: #ffffff;
+  color: #0754a5;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.process-btn:hover {
+  background: #16a9f5;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+
+@media (max-width: 900px) {
+  .process-slide {
+    flex-basis: 50%;
+  }
+
+  .process-card h3 {
+    font-size: 19px;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .process-section {
+    padding: 60px 0;
+  }
+
+  .process-section .wrap {
+    width: 92%;
+  }
+
+  .process-header {
+    margin-bottom: 35px;
+  }
+
+  .process-header h2 {
+    font-size: 27px;
+  }
+
+  .process-header p {
+    font-size: 14px;
+  }
+
+  .process-label {
+    font-size: 10px;
+    padding: 8px 16px;
+  }
+
+  .process-slide {
+    flex-basis: 100%;
+    padding: 10px 15px;
+  }
+
+  .process-image {
+    height: 190px;
+  }
+
+  .process-content {
+    padding: 22px 18px;
+  }
+
+  .process-card h3 {
+    min-height: auto;
+    font-size: 19px;
+  }
+
+  .carousel-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .prev-arrow {
+    left: -10px;
+  }
+
+  .next-arrow {
+    right: -10px;
+  }
+
+  .process-footer {
+    margin-top: 45px;
+    padding: 35px 20px;
+  }
+
+  .process-footer h3 {
+    font-size: 22px;
+  }
+
+  .process-footer p {
+    font-size: 13px;
+  }
+
+  .process-btn {
+    padding: 12px 26px;
+    font-size: 13px;
+  }
+}
+.process-slide {
+  min-width: 0;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.process-carousel-track {
+  display: flex;
+  transition: transform 0.5s ease;
+  will-change: transform;
+}
+
+===== F:\tele\minova-website\src\components\Process.jsx =====
+
+import { useState, useEffect } from 'react';
+import { steps } from '../data/content';
+import './process.css';
+
+import registrationImage from '../assets/application&register.png';
+import screeningImage from '../assets/screening&select.png';
+import trainingImage from '../assets/training.png';
+import experienceImage from '../assets/practical.png';
+import evaluationImage from '../assets/performance.png';
+import careerImage from '../assets/career.png';
+
+const processTitles = [
+  'Registration & Application',
+  'Screening & Selection',
+  'Training & Guidance',
+  'Practical Experience',
+  'Performance Evaluation',
+  'Career Growth & Certification'
+];
+
+const processImages = [
+  registrationImage,
+  screeningImage,
+  trainingImage,
+  experienceImage,
+  evaluationImage,
+  careerImage
+];
+
+export default function Process() {
+  const totalSteps = Math.min(steps.length, 6);
+
+  const getVisibleCount = () => {
+    if (window.innerWidth <= 600) return 1;
+    if (window.innerWidth <= 900) return 2;
+    return 3;
+  };
+
+  const [visibleCount, setVisibleCount] = useState(getVisibleCount);
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  useEffect(() => {
+    const handleResize = () => {
+      setVisibleCount(getVisibleCount());
+    };
+
+    window.addEventListener('resize', handleResize);
+
+    return () => {
+      window.removeEventListener('resize', handleResize);
+    };
+  }, []);
+
+  const maxIndex = Math.max(0, totalSteps - visibleCount);
+
+  useEffect(() => {
+    setActiveIndex((prev) => Math.min(prev, maxIndex));
+  }, [maxIndex]);
+
+  const nextSlide = () => {
+    setActiveIndex((prev) => (
+      prev >= maxIndex ? 0 : prev + 1
+    ));
+  };
+
+  const prevSlide = () => {
+    setActiveIndex((prev) => (
+      prev <= 0 ? maxIndex : prev - 1
+    ));
+  };
+
+  return (
+    <section id="process" className="process-section">
+      <div className="wrap">
+
+       
+        <div className="process-header">
+          <span className="process-label">
+            OUR WORKING PROCESS
+          </span>
+
+          <h2>
+            From First Contact to <span>Success</span>
+          </h2>
+
+          <p>
+            We follow a simple, transparent and effective
+            process to understand your needs and deliver
+            the right business solutions.
+          </p>
+        </div>
+
+        
+        <div className="process-carousel">
+
+          <button
+            className="carousel-arrow prev-arrow"
+            onClick={prevSlide}
+            aria-label="Previous steps"
+            type="button"
+          >
+            &#10094;
+          </button>
+
+          <div className="process-carousel-window">
+            <div
+              className="process-carousel-track"
+              style={{
+                width: `${(totalSteps / visibleCount) * 100}%`,
+                transform: `translateX(-${(activeIndex / totalSteps) * 100}%)`
+              }}
+            >
+              {steps.slice(0, 6).map((step, index) => (
+                <div
+                  className="process-slide"
+                  key={index}
+                  style={{
+                    flex: `0 0 ${100 / totalSteps}%`
+                  }}
+                >
+                  <div className="process-card">
+
+                    <div className="process-image">
+                      <img
+                        src={processImages[index]}
+                        alt={processTitles[index]}
+                        loading="lazy"
+                      />
+
+                      <span className="process-number">
+                        {String(index + 1).padStart(2, '0')}
+                      </span>
+                    </div>
+
+                    <div className="process-content">
+
+                      <span className="process-step">
+                        STEP {String(index + 1).padStart(2, '0')}
+                      </span>
+
+                      <h3>{processTitles[index]}</h3>
+
+                      <p>{step.text}</p>
+
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <button
+            className="carousel-arrow next-arrow"
+            onClick={nextSlide}
+            aria-label="Next steps"
+            type="button"
+          >
+            &#10095;
+          </button>
+
+        </div>
+
+        
+        <div className="process-dots">
+          {Array.from({ length: maxIndex + 1 }).map((_, index) => (
+            <button
+              key={index}
+              type="button"
+              className={`process-dot ${
+                activeIndex === index ? 'active' : ''
+              }`}
+              onClick={() => setActiveIndex(index)}
+              aria-label={`Go to slide ${index + 1}`}
+            />
+          ))}
+        </div>
+
+        <div className="process-footer">
+          <h3>Ready to start your journey with us?</h3>
+
+          <p>
+            Let's build something successful together.
+          </p>
+
+          <a href="#contact" className="process-btn">
+            Get Started →
+          </a>
+        </div>
+
+      </div>
+    </section>
+  );
+}
+
+
+===== F:\tele\minova-website\src\components\services.css =====
+
+.services-section {
+  padding: 90px 20px;
+  background: #f4f9ff;
+}
+
+.services-section .wrap {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.services-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.services-label {
+  display: inline-block;
+  color: #16a9f5;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.services-header h2 {
+  font-size: 38px;
+  color: #06245c;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.services-header h2 span {
+  color: #16a9f5;
+}
+
+.services-header p {
+  max-width: 650px;
+  margin: auto;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  align-items: stretch;
+}
+
+.service-card {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e1ecf8;
+  box-shadow: 0 8px 25px rgba(6, 36, 92, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(6, 36, 92, 0.14);
+}
+
+.service-image {
+  width: 100%;
+  height: 280px;
+  background: #ffffff;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.service-card:hover .service-image img {
+  transform: scale(1.03);
+}
+
+.service-number {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #0b47a8;
+  color: #ffffff;
+  padding: 8px 13px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.service-content {
+  padding: 28px;
+}
+
+.service-category {
+  display: inline-block;
+  color: #16a9f5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.service-content h3 {
+  color: #06245c;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.service-description {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.service-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.service-content ul li {
+  position: relative;
+  padding-left: 22px;
+  color: #52627a;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.service-content ul li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #16a9f5;
+  font-weight: 800;
+}
+
+@media (max-width: 768px) {
+  .services-section {
+    padding: 65px 18px;
+  }
+
+  .services-header h2 {
+    font-size: 30px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .service-image {
+    height: 260px;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-header h2 {
+    font-size: 26px;
+  }
+
+  .services-header p {
+    font-size: 14px;
+  }
+
+  .service-content {
+    padding: 22px;
+  }
+
+  .service-content h3 {
+    font-size: 21px;
+  }
+
+  .service-content ul {
+    grid-template-columns: 1fr;
+  }
+
+  .service-image {
+    height: 220px;
+  }
+}
+@media (max-width: 480px) {
+  .services-section {
+    padding: 50px 15px;
+    height: auto;
+    min-height: auto;
+    overflow: visible;
+  }
+
+  .services-section .wrap {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    height: auto;
+    overflow: visible;
+  }
+
+  .service-card {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .service-image {
+    width: 100%;
+    height: 220px;
+  }
+
+  .service-content {
+    height: auto;
+    padding: 22px;
+  }
+
+  .service-content ul {
+    grid-template-columns: 1fr;
+  }
+
+  .services-header h2 {
+    font-size: 26px;
+  }
+
+  .services-header p {
+    font-size: 14px;
+  }
+}
+
+===== F:\tele\minova-website\src\components\Services.jsx =====
+
+import { Link } from 'react-router-dom';
+import voiceImage from '../assets/voice-process.jpg';
+import nonVoiceImage from '../assets/non-voice-process.jpg';
+import itImage from '../assets/it-services.jpg';
+import nonItImage from '../assets/non-it-services.jpg';
+import './services.css';
+
+const services = [
+  {
+    number: '01',
+    category: 'BUSINESS SERVICES',
+    title: 'Voice Process',
+    image: voiceImage,
+    description:
+      'We provide professional voice-based customer communication solutions to help businesses build strong customer relationships.',
+    items: [
+      'Inbound Customer Support',
+      'Outbound Calling',
+      'Telecalling Services',
+      'Lead Generation',
+      'Appointment Scheduling',
+      'Customer Follow-ups'
+    ]
+  },
+  {
+    number: '02',
+    category: 'BUSINESS SERVICES',
+    title: 'Non-Voice Process',
+    image: nonVoiceImage,
+    description:
+      'We deliver efficient non-voice support solutions to manage customer requests and improve business operations.',
+    items: [
+      'Email Support',
+      'Chat Support',
+      'Data Entry',
+      'Back Office Support',
+      'Data Processing',
+      'Customer Query Management'
+    ]
+  },
+  {
+    number: '03',
+    category: 'TECHNOLOGY SERVICES',
+    title: 'IT Services',
+    image: itImage,
+    description:
+      'We provide modern technology solutions to help businesses improve their digital presence and operational efficiency.',
+    items: [
+      'Website Development',
+      'Web Application Development',
+      'Software Development',
+      'Mobile App Development',
+      'UI/UX Design',
+      'Technical Support'
+    ]
+  },
+  {
+    number: '04',
+    category: 'BUSINESS SUPPORT',
+    title: 'Non-IT Services',
+    image: nonItImage,
+    description:
+      'We offer professional business support services to improve productivity, management and organizational growth.',
+    items: [
+      'HR Support',
+      'Recruitment Assistance',
+      'Digital Marketing',
+      'Business Development',
+      'Sales and Marketing',
+      'Administrative Support'
+    ]
+  }
+];
+
+export default function Services() {
+  return (
+    <section id="services" className="services-section">
+      <div className="wrap">
+
+        <div className="services-header">
+          <span className="services-label">WHAT WE OFFER</span>
+          <h2>
+            Our <span>Services</span>
+          </h2>
+          <p>
+            We provide reliable business and technology solutions
+            designed to support your growth, improve efficiency,
+            and create new opportunities.
+          </p>
+        </div>
+
+        <div className="services-grid">
+          {services.map((service) => (
+            <div className="service-card" key={service.number}>
+
+              <div className="service-image">
+                <img
+                  src={service.image}
+                  alt={service.title}
+                  loading="lazy"
+                />
+                <span className="service-number">
+                  {service.number}
+                </span>
+              </div>
+
+              <div className="service-content">
+                <span className="service-category">
+                  {service.category}
+                </span>
+
+                <h3>{service.title}</h3>
+
+                <p className="service-description">
+                  {service.description}
+                </p>
+
+                <ul>
+                  {service.items.map((item, index) => (
+                    <li key={index}>{item}</li>
+                  ))}
+                </ul>
+
+              </div>
+            </div>
+          ))}
+        </div>
+
+      </div>
+    </section>
+  );
+}
+
+
+===== F:\tele\minova-website\src\data\content.js =====
+export const company = {
+  name: 'Minova Technologies',
+  address: 'No. 3, First Floor, TIDEL Neo, Thiruchitrambalam Kootroad - 605111',
+  email: 'hr@minovatech.in', 
+  phone: '+91 9487889382', 
+  hours: 'Monday to Saturday, 9:30 AM to 6:30 PM',
+};
+
+export const links = ['About', 'Services', 'Process', 'Contact'];
+
+export const hero = {
+  title: 'Empowering Businesses Through Technology & Talent',
+  text: 'Minova Technologies delivers reliable IT solutions, business support services, voice and non-voice process solutions to help businesses grow efficiently and achieve their goals.',
+};
+
+export const about = {
+  title: 'A support team you can reach and visit',
+  text: [
+    'Minova Technologies is a business services company based at TIDEL Neo, near Thiruchitrambalam Kootroad.',
+    'We work with small and growing businesses that need reliable people for routine but important work, with clear timelines and a single point of contact.',
+  ],
+  values: ['Accuracy checked before delivery', 'Your data kept confidential', 'Local talent, trained for your process'],
+};
+export const services = [
+  { name: 'Data entry and processing', text: 'Forms, records and catalogues typed, cleaned and organised.' },
+  { name: 'Customer support', text: 'Calls, emails and chat answered in Tamil and English.' },
+  { name: 'Accounts support', text: 'Invoices, bookkeeping entries and payment follow-ups.' },
+  { name: 'Document management', text: 'Scanning, indexing and safe digital filing.' },
+  { name: 'HR and payroll support', text: 'Attendance, employee records and salary sheets.' },
+  { name: 'Telecalling', text: 'Lead follow-ups, reminders and feedback calls.' },
+];
+export const stpes = [
+  { name: 'Tell us the work', text: 'Share what you need, how much and by when.' },
+  { name: 'Try a sample', text: 'We complete a small batch so you can check quality.' },
+  { name: 'Agree the plan', text: 'We fix the price, timeline and reporting.' },
+  { name: 'We deliver', text: 'You get regular updates and checked output.' },
+];
+export const steps = [
+  {
+    name: 'Registration & Application',
+    text: 'Candidates can register for our voice process opportunities or apply for internship programs based on their interests and career goals.'
+  },
+  {
+    name: 'Screening & Selection',
+    text: 'We evaluate communication skills, basic knowledge, interests and eligibility to identify the right candidates for each opportunity.'
+  },
+  {
+    name: 'Training & Guidance',
+    text: 'Selected candidates receive professional communication training, technical guidance and industry-oriented learning from our team.'
+  },
+  {
+    name: 'Practical Experience',
+    text: 'Voice process candidates participate in mock calls and live calling activities, while interns work on real-time projects and practical tasks.'
+  },
+  {
+    name: 'Performance Evaluation',
+    text: 'We monitor performance, evaluate skills, provide feedback and guide candidates to improve their professional abilities.'
+  },
+  {
+    name: 'Career Growth & Certification',
+    text: 'Successful candidates gain valuable industry experience, career guidance and internship certificates based on program completion and eligibility.'
+  }
+];
+
+
+===== F:\tele\minova-website\src\pages\Internships.jsx =====
+import { Link } from 'react-router-dom';
+import { company } from '../data/content';
+import './pages.css';
+
+const programs = [
+  { name: 'HR Internship', text: 'Exposure to hiring and employee support work.' },
+  { name: 'Digital Marketing Internship', text: 'Exposure to online promotion and content work.' },
+  { name: 'Business Development Internship', text: 'Exposure to finding and building business opportunities.' },
+  { name: 'Sales and Marketing Internship', text: 'Exposure to customer outreach and selling.' },
+  { name: 'Customer Relationship Management', text: 'Learn how to manage and follow up with customers.' },
+  { name: 'Communication Skills Development', text: 'Practise speaking and writing professionally.' },
+];
+
+export default function Internships() {
+  return (
+    <main className="page">
+      <div className="page-wrap">
+        <Link to="/" className="page-back">← Back to services</Link>
+
+        <h1>Internship Programs</h1>
+        <p className="page-intro">
+          Learning opportunities that help students and freshers gain
+          practical exposure and develop professional skills.
+        </p>
+
+        <div className="page-grid">
+          {programs.map((item) => (
+            <div className="page-card" key={item.name}>
+              <h2>{item.name}</h2>
+              <p>{item.text}</p>
+            </div>
+          ))}
+        </div>
+
+        <a className="page-button" href={`mailto:${company.email}?subject=Internship application`}>
+          Apply by email
+        </a>
+      </div>
+    </main>
+  );
+}
+
+
+===== F:\tele\minova-website\src\pages\pages.css =====
+.page {
+  min-height: 100vh;
+  padding: 60px 0;
+  background: #f5f9ff;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.page-wrap {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.page-back {
+  color: #168bd2;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.page h1 {
+  margin: 25px 0 12px;
+  color: #082c5c;
+  font-size: clamp(28px, 4vw, 40px);
+}
+
+.page-intro {
+  max-width: 650px;
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.page-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  margin: 35px 0;
+}
+
+.page-card {
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #e3edf7;
+  border-radius: 12px;
+}
+
+.page-card h2 {
+  margin: 0 0 10px;
+  color: #082c5c;
+  font-size: 18px;
+}
+
+.page-card p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.page-button {
+  display: inline-block;
+  padding: 14px 25px;
+  background: #168bd2;
+  color: #fff;
+  border-radius: 7px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.page-button:hover {
+  background: #082c5c;
+}
+
+
+===== F:\tele\minova-website\src\pages\VoiceProcess.jsx =====
+import { Link } from 'react-router-dom';
+import { company } from '../data/content';
+import './pages.css';
+
+const services = [
+  { name: 'Inbound Customer Support', text: 'Answering customer calls and helping with their questions.' },
+  { name: 'Outbound Calling', text: 'Calling customers on behalf of your business.' },
+  { name: 'Telecalling Services', text: 'Reminders, feedback and information calls.' },
+  { name: 'Lead Generation', text: 'Finding and qualifying people interested in your offer.' },
+  { name: 'Appointment Scheduling', text: 'Booking and confirming appointments.' },
+  { name: 'Customer Follow-ups', text: 'Keeping in touch so that no enquiry is missed.' },
+];
+
+export default function VoiceProcess() {
+  return (
+    <main className="page">
+      <div className="page-wrap">
+        <Link to="/" className="page-back">← Back to services</Link>
+
+        <h1>Voice Process Solutions</h1>
+        <p className="page-intro">
+          We help businesses manage customer communication through
+          professional inbound and outbound calling services.
+        </p>
+
+        <div className="page-grid">
+          {services.map((item) => (
+            <div className="page-card" key={item.name}>
+              <h2>{item.name}</h2>
+              <p>{item.text}</p>
+            </div>
+          ))}
+        </div>
+
+        <a className="page-button" href={`mailto:${company.email}?subject=Voice process enquiry`}>
+          Send an enquiry
+        </a>
+      </div>
+    </main>
+  );
+}
+
+
+===== F:\tele\minova-website\src\styles\index.css =====
+:root {
+  --sky: #16a9f5;
+  --dark: #06245c;
+  --blue: #0b47a8;
+  --tint: #eaf6fe;
+  --white: #fff;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { font-family: Montserrat, Arial, sans-serif; color: var(--dark); background: var(--white); line-height: 1.7; }
+.wrap { width: min(1100px, 92%); margin: auto; }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 800; line-height: 1.15; max-width: 16ch; }
+h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.25; margin-bottom: 20px; }
+h3 { font-size: 1.1rem; margin-bottom: 6px; }
+p { margin-bottom: 14px; }
+
+.nav { position: sticky; top: 0; z-index: 10; background: var(--white); border-bottom: 3px solid var(--sky); }
+.nav-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; padding: 10px 0; }
+.logo { height: 48px; display: block; }
+.links { display: flex; gap: 28px; }
+.links a { color: var(--dark); text-decoration: none; font-weight: 500; }
+.links a:hover { color: var(--blue); text-decoration: underline; }
+.menu { display: none; background: var(--dark); color: var(--white); border: 0; padding: 8px 14px; border-radius: 6px; font: inherit; }
+
+/* curved edge taken from the banner */
+.hero { background: linear-gradient(120deg, var(--dark), var(--blue)); color: var(--white); padding: 90px 0 150px; position: relative; overflow: hidden; }
+.hero::after { content: ''; position: absolute; left: -10%; width: 120%; height: 140px; bottom: -80px; background: var(--white); border-top: 12px solid var(--sky); border-radius: 50% 50% 0 0; transform: rotate(-2deg); }
+.hero p { max-width: 52ch; margin: 20px 0 28px; }
+
+.btn { display: inline-block; background: var(--sky); color: var(--dark); font: inherit; font-weight: 700; padding: 12px 24px; border: 2px solid var(--sky); border-radius: 6px; text-decoration: none; cursor: pointer; margin-right: 12px; margin-bottom: 8px; }
+.ghost { background: transparent; color: var(--white); }
+
+.section { padding: 70px 0; }
+.tint { background: var(--tint); }
+.dark { background: var(--dark); color: var(--white); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.values { list-style: none; align-self: center; }
+.values li { border-left: 6px solid var(--sky); padding: 14px 18px; margin-bottom: 14px; background: var(--tint); font-weight: 700; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.service { background: var(--white); padding: 24px; border-top: 4px solid var(--blue); }
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; list-style-position: inside; }
+.steps li { border-top: 4px solid var(--sky); padding-top: 14px; }
+.steps li::marker { font-size: 1.6rem; font-weight: 800; color: var(--blue); }
+
+form label { display: block; margin-bottom: 14px; }
+input, textarea { display: block; width: 100%; margin-top: 4px; padding: 11px; border: 2px solid transparent; border-radius: 6px; font: inherit; }
+input:focus, textarea:focus { border-color: var(--sky); outline: none; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
+.footer { text-align: center; padding: 20px; border-top: 3px solid var(--sky); }
+
+@media (max-width: 760px) {
+  .two { grid-template-columns: 1fr; }
+  .menu { display: block; }
+  .links { display: none; width: 100%; flex-direction: column; gap: 10px; padding-top: 12px; }
+  .links.open { display: flex; }
+  .logo { height: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.hero {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+
+.hero h1,
+.hero p {
+  color: #fff;
+}
+
+.hero .wrap {
+  position: relative;
+  z-index: 1;
+}
+
+.hero {
+  width: 100%;
+  min-height: calc(100vh - 65px);
+  display: flex;
+  align-items: center;
+  position: relative;
+
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+
+  color: #fff;
+  overflow: hidden;
+}
+
+.hero .wrap {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  color: #fff;
+  max-width: 650px;
+}
+
+.hero p {
+  color: #fff;
+  max-width: 600px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .hero {
+    min-height: calc(100vh - 60px);
+    background-position: center center !important;
+  }
+
+  .hero .wrap {
+    padding: 40px 20px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+}
+
+.about-section {
+  padding: 100px 0;
+  background: #f5faff;
+}
+
+.about-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-label {
+  color: #16a9f5;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-heading h2 {
+  font-size: 40px;
+  color: #06245c;
+  margin-top: 12px;
+}
+
+.about-line {
+  width: 65px;
+  height: 4px;
+  background: #16a9f5;
+  margin: 18px auto 0;
+  border-radius: 5px;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.about-text h3 {
+  font-size: 30px;
+  line-height: 1.4;
+  color: #06245c;
+  margin-bottom: 22px;
+}
+
+.about-text h3 span {
+  color: #16a9f5;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #5c6675;
+  margin-bottom: 18px;
+}
+
+.about-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 14px 25px;
+  background: #16a9f5;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.about-btn:hover {
+  background: #06245c;
+  transform: translateY(-3px);
+}
+
+.values-heading {
+  margin-bottom: 25px;
+}
+
+.values-heading span {
+  color: #16a9f5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.values-heading h3 {
+  color: #06245c;
+  font-size: 27px;
+  margin-top: 8px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.value-card {
+  background: white;
+  padding: 28px 22px;
+  min-height: 145px;
+  border-radius: 12px;
+  border: 1px solid #e4eef8;
+  position: relative;
+  transition: 0.3s;
+}
+
+.value-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(6, 36, 92, 0.1);
+  border-color: #16a9f5;
+}
+
+.value-number {
+  color: #16a9f5;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.value-card h4 {
+  font-size: 17px;
+  color: #06245c;
+}
+
+.value-arrow {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  color: #16a9f5;
+  font-size: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-section {
+    padding: 65px 0;
+  }
+
+  .about-heading h2 {
+    font-size: 30px;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .about-text h3 {
+    font-size: 25px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .value-card {
+    padding: 20px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+

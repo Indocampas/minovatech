@@ -1,5 +1,5 @@
 
-import './Gallery.css';
+import './gallery.css';
 
 const galleryImages = [
   {
